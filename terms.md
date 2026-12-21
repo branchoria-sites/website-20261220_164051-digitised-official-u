@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-21 00:43:00"
+last_modified_at: "2026-12-21 02:27:10"
 structured_data_article: false
 ---
 The information on UFO Archive Files is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.

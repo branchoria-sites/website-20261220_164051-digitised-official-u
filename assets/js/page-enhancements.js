@@ -498,7 +498,6 @@
     if (!scripts.length) {
       return;
     }
-    var openLabel = getUiString("open-report", "Read more");
     var expandLabel = getUiString("expand-section", "Expand section");
     var baseUrl = getSiteBaseUrl();
     var renderBranchList = function (items, level) {
@@ -515,7 +514,10 @@
           html += '<button class="sidebar-toggle" type="button" data-sidebar-toggle aria-expanded="false" aria-label="' + escapeHtml(expandAria) + '" title="' + escapeHtml(expandAria) + '">+</button>';
         }
         var href = baseUrl && url.indexOf(baseUrl + "/") === 0 ? url : baseUrl + url;
-        html += '<a class="sidebar-link" href="' + escapeHtml(href) + '" title="' + escapeHtml(fullTitle) + '" aria-label="' + escapeHtml(openLabel + ": " + fullTitle) + '" data-sidebar-search="' + escapeHtml((title + " " + fullTitle).toLowerCase()) + '">' + escapeHtml(title) + "</a>";
+        // No aria-label: the visible title names the link. A "Read more: ..."
+        // override hides the visible label from the accessible name
+        // (label-content-name-mismatch); title stays as the tooltip.
+        html += '<a class="sidebar-link" href="' + escapeHtml(href) + '" title="' + escapeHtml(fullTitle) + '" data-sidebar-search="' + escapeHtml((title + " " + fullTitle).toLowerCase()) + '">' + escapeHtml(title) + "</a>";
         if (children) {
           html += '<div class="sidebar-children" data-sidebar-children>' + renderBranchList(children, level + 1) + "</div>";
         }
@@ -3445,6 +3447,9 @@
     initSearchTabKeyboard();
     if (typeof PhoenixUI.initializers.articleLightbox === "function") {
       PhoenixUI.initializers.articleLightbox();
+    }
+    if (typeof PhoenixUI.initializers.articleScrollRegions === "function") {
+      PhoenixUI.initializers.articleScrollRegions();
     }
   }
 

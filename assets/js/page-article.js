@@ -1851,9 +1851,44 @@
     });
   }
 
+  /* Tables become the horizontal scroll container below the desktop tier
+     (body.page-article .article-body table { display:block; overflow-x:auto }
+     at <=980px). A scrollable region has to be keyboard-reachable, so any
+     article table that actually overflows gets tabindex="0" (axe
+     scrollable-region-focusable). Re-checked on resize and when the article
+     box changes size, since the overflow depends on the viewport tier. */
+  function initScrollableRegions() {
+    var article = document.querySelector(".article-body");
+    if (!article) {
+      return;
+    }
+    var tables = article.querySelectorAll("table");
+    if (!tables.length) {
+      return;
+    }
+    function mark() {
+      for (var i = 0; i < tables.length; i += 1) {
+        var table = tables[i];
+        if (table.hasAttribute("tabindex")) {
+          continue;
+        }
+        if (table.scrollWidth > table.clientWidth + 1) {
+          table.setAttribute("tabindex", "0");
+        }
+      }
+    }
+    mark();
+    window.addEventListener("resize", mark);
+    if (typeof window.ResizeObserver === "function") {
+      var observer = new window.ResizeObserver(mark);
+      observer.observe(article);
+    }
+  }
+
   PhoenixUI.initializers.articleToc = buildPageToc;
   PhoenixUI.initializers.articleEndnotes = initEndnotesCollapsing;
   PhoenixUI.initializers.articleActions = initPageActionButtons;
   PhoenixUI.initializers.articleLightbox = initImageLightbox;
   PhoenixUI.initializers.citationPopoverClamp = initCitationPopoverClamp;
+  PhoenixUI.initializers.articleScrollRegions = initScrollableRegions;
 })();

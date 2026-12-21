@@ -2029,7 +2029,9 @@
 
         link.title = getFullLabel(node);
 
-        link.setAttribute("aria-label", "Open page: " + getFullLabel(node));
+        // No aria-label: the node link's visible label/title names it; an
+        // "Open page: ..." override hid the visible text from the accessible
+        // name (axe label-content-name-mismatch, WCAG 2.5.3).
 
 
 

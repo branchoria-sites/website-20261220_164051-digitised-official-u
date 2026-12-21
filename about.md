@@ -3,7 +3,7 @@ layout: default
 title: "About UFO Archive Files"
 permalink: /about/
 description: "What UFO Archive Files covers and how its content is produced."
-last_modified_at: "2026-12-21 00:43:00"
+last_modified_at: "2026-12-21 02:27:10"
 structured_data_article: false
 ---
 UFO Archive Files is an independently published reference site.

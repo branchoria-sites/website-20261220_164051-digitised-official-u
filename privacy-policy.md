@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-21 00:43:00"
+last_modified_at: "2026-12-21 02:27:10"
 structured_data_article: false
 ---
 UFO Archive Files is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.

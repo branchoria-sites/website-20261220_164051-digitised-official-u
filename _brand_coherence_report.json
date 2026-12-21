@@ -7,8 +7,8 @@
   "files"
  ],
  "full_phrase_match_count": 1,
- "generated_at": "2026-12-21T00:43:48",
- "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...ives-around/' | relative_url }}\" title=\"ufo archive files\" aria-label=\"open page: ufo archive fil...\"",
+ "generated_at": "2026-12-21T02:27:31",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...ives-around/' | relative_url }}\" title=\"ufo archive files\"> <div class=\"ct-node-thumb\">...\"",
  "page_sources_scanned": 6,
  "page_sources_unread": 0,
  "page_sources_unread_paths": [],

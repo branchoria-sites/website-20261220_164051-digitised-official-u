@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-21 00:43:00"
+last_modified_at: "2026-12-21 02:27:10"
 structured_data_article: false
 ---
 Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn UFO Archive Files a commission.

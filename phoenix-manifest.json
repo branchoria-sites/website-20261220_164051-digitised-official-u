@@ -5,7 +5,7 @@
     "identity_source": "legacy_job_id",
     "network": "unassigned",
     "title": "UFO Archive Files",
-    "canonical_url": "https://branchoria-sites.github.io",
+    "canonical_url": "http://ufo-archive-files.branchoria.com",
     "description": "Practical guides on UFO Archive Files, organized for fast browsing and comparison.",
     "primary_focus_id": "ufo",
     "focus_ids": [
@@ -19,7 +19,7 @@
   },
   "release_id": "release-295a7cb0efd1ffa7ee7d",
   "previous_release_id": "",
-  "generated_at": "2026-12-21T00:42:59Z",
+  "generated_at": "2026-12-21T02:27:09Z",
   "entity_entrypoints": [
     {
       "entity_id": "program:project-blue-book",
@@ -32,7 +32,7 @@
       "id": "l1-20261220-d-ufo-archives:page:48de26ff5b064b37c3127dc1",
       "logical_id": "digitised-official-ufo-archives-ar-e23dd7",
       "identity_source": "article_manifest",
-      "canonical_url": "https://branchoria-sites.github.io/digitised-official-ufo-archives-around/",
+      "canonical_url": "http://ufo-archive-files.branchoria.com/digitised-official-ufo-archives-around/",
       "title": "Where Official UFO Files Survive, and What They Actually Hold",
       "summary": "There is no single global, searchable archive of official UFO records. The material is held by national archives, defence ministries, intelligence agencies and, increasingly, dedicated government programmes.",
       "hierarchy": {
@@ -52,7 +52,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:7aa6481177488afb8149536c12c2bc955ec7f42033730c47611ac91948a1a8f0",
       "reconciliation_fingerprint": "sha256:df84d604b09f14c42c9e2098c0d5cbe81db0f9eb318fc2d6198a292e9a33ef6f",
-      "updated_at": "2026-12-21T00:42:34Z",
+      "updated_at": "2026-12-21T02:26:52Z",
       "primary_entity_ids": [
         "program:project-blue-book"
       ],
@@ -64,7 +64,7 @@
       "id": "l1-20261220-d-ufo-archives:page:51a2293f1e0a753fb8e2a2be",
       "logical_id": "digitised-official-ufo-archives-ar-e23dd7-access-limits-and-foia-d9735c",
       "identity_source": "article_manifest",
-      "canonical_url": "https://branchoria-sites.github.io/why-the-ufo-file-you-want-is-still/",
+      "canonical_url": "http://ufo-archive-files.branchoria.com/why-the-ufo-file-you-want-is-still/",
       "title": "Access and FOIA",
       "summary": "Redaction, closure periods and agency filing systems decide what a reader can actually see, and a freedom-of-information request often does more than a search",
       "hierarchy": {
@@ -85,7 +85,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:ee4d31a1d30e7e904bf1b2900a63cf523417b60b0f746544f92ba5869ea84db3",
       "reconciliation_fingerprint": "sha256:d7ab2cf7bcfcb452e1dfad9da2e583472ce8d44f3293076a2160f326c10cee23",
-      "updated_at": "2026-12-21T00:42:48Z",
+      "updated_at": "2026-12-21T02:27:03Z",
       "contextual_entity_ids": [
         "program:project-blue-book"
       ]
@@ -94,7 +94,7 @@
       "id": "l1-20261220-d-ufo-archives:page:cecf6dd743d87953b7c90332",
       "logical_id": "digitised-official-ufo-archives-ar-e23dd7-geipan-case-database-d17627",
       "identity_source": "article_manifest",
-      "canonical_url": "https://branchoria-sites.github.io/inside-geipan-frances-official-case/",
+      "canonical_url": "http://ufo-archive-files.branchoria.com/inside-geipan-frances-official-case/",
       "title": "GEIPAN Database",
       "summary": "GEIPAN publishes anonymised investigation reports through the national space agency, making it the closest thing to a working official UFO database.",
       "hierarchy": {
@@ -115,7 +115,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:a53140115aeecb8baf2e87057e1104a913df087d1b8fea518fb8fad02080ce73",
       "reconciliation_fingerprint": "sha256:09232ae18caf1bf3fbe8c63380e57b33f9711dacfb18b14045076cdfd3758acd",
-      "updated_at": "2026-12-21T00:42:41Z",
+      "updated_at": "2026-12-21T02:26:58Z",
       "contextual_entity_ids": [
         "program:project-blue-book"
       ]
@@ -124,7 +124,7 @@
       "id": "l1-20261220-d-ufo-archives:page:9fe5b568b46288f6520815fa",
       "logical_id": "digitised-official-ufo-archives-ar-e23dd7:index",
       "identity_source": "generated_parent_logical_id",
-      "canonical_url": "https://branchoria-sites.github.io/digitised-official-ufo-archives-around-the-world/contents/",
+      "canonical_url": "http://ufo-archive-files.branchoria.com/digitised-official-ufo-archives-around-the-world/contents/",
       "title": "All Topics",
       "summary": "Guide to sub-topic pages of Digitised official UFO archives around the world, covering Access and FOIA, GEIPAN Database and Blue Book Files.",
       "hierarchy": {
@@ -151,7 +151,7 @@
       "id": "l1-20261220-d-ufo-archives:page:592f2db479709ae914eb6daf",
       "logical_id": "digitised-official-ufo-archives-ar-e23dd7-project-blue-book-records-ad1d41",
       "identity_source": "article_manifest",
-      "canonical_url": "https://branchoria-sites.github.io/blue-book-files/",
+      "canonical_url": "http://ufo-archive-files.branchoria.com/blue-book-files/",
       "title": "Blue Book Files",
       "summary": "The Air Force's Blue Book series is the best-known official UFO record set, but free catalogue entries often stop short of a downloadable case file.",
       "hierarchy": {
@@ -172,7 +172,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:c6477f39a0a9cf71e6a05e04e68e3b788d1173362d190216a7ceb7b1f621fb1b",
       "reconciliation_fingerprint": "sha256:a34045a2119ebf39cebd7f03dbb882c501dac2e943e124b028590d347529da9a",
-      "updated_at": "2026-12-21T00:42:57Z",
+      "updated_at": "2026-12-21T02:27:08Z",
       "contextual_entity_ids": [
         "program:project-blue-book"
       ]

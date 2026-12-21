@@ -5,7 +5,7 @@ page_heading_title: "Where Official UFO Files Survive, and What They Actually Ho
 heading_title: "Where Official UFO Files Survive, and What They Actually Hold"
 permalink: /
 home: true
-last_modified_at: "2026-12-21 00:43:01"
+last_modified_at: "2026-12-21 02:27:11"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -423,7 +423,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer home-vertical-toggle-spacer-locked" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-root" data-depth="1" data-level="1" data-node-id="node-digitised-official-ufo-archives-ar-e23dd7" data-node-kind="root" data-semantic-level="root">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'digitised-official-ufo-archives-around/' | relative_url }}" title="UFO Archive Files" aria-label="Open page: UFO Archive Files">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'digitised-official-ufo-archives-around/' | relative_url }}" title="UFO Archive Files">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Digitised_official_UFO_archives_ar_e23dd7-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -444,7 +444,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-digitised-official-ufo-archives-ar-e23dd7-access-limits-and-foia-d9735c" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'why-the-ufo-file-you-want-is-still/' | relative_url }}" title="Why the UFO File You Want Is Still Closed, and How to Ask | UFO Archive Files" aria-label="Open page: Why the UFO File You Want Is Still Closed, and How to Ask | UFO Archive Files">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'why-the-ufo-file-you-want-is-still/' | relative_url }}" title="Why the UFO File You Want Is Still Closed, and How to Ask | UFO Archive Files">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -464,7 +464,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-digitised-official-ufo-archives-ar-e23dd7-project-blue-book-records-ad1d41" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'blue-book-files/' | relative_url }}" title="Project Blue Book Online: What You Can Read and Download | UFO Archive Files" aria-label="Open page: Project Blue Book Online: What You Can Read and Download | UFO Archive Files">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'blue-book-files/' | relative_url }}" title="Project Blue Book Online: What You Can Read and Download | UFO Archive Files">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -484,7 +484,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-digitised-official-ufo-archives-ar-e23dd7-geipan-case-database-d17627" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'inside-geipan-frances-official-case/' | relative_url }}" title="Inside GEIPAN: France&#x27;s Official Case Database, Open to All | UFO Archive Files" aria-label="Open page: Inside GEIPAN: France&#x27;s Official Case Database, Open to All | UFO Archive Files">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'inside-geipan-frances-official-case/' | relative_url }}" title="Inside GEIPAN: France&#x27;s Official Case Database, Open to All | UFO Archive Files">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>

@@ -344,7 +344,10 @@
                   {% if hero_has_highlights %}
                   <section class="article-hero-highlights" aria-label="{{ ui.key_sections | default: 'Key sections' | escape }}">
                     <p class="article-hero-highlights-title">{{ ui.inside_this_report | default: 'On this page' }}</p>
-                    <ul class="article-hero-highlights-list">
+                    {% comment %}tabindex="0": at phone width this list is capped at 6.6rem and
+                      scrolls; a scrollable region must be keyboard-reachable (axe
+                      scrollable-region-focusable).{% endcomment %}
+                    <ul class="article-hero-highlights-list" tabindex="0">
                       {% for item in page.planned_sections limit: 3 %}
                       <li>{{ item | escape }}</li>
                       {% endfor %}

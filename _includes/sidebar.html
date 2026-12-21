@@ -54,7 +54,11 @@
       {% if has_children and is_fixed_home_root == false %}
       <button class="sidebar-toggle" type="button" data-sidebar-toggle aria-expanded="{% if is_expanded %}true{% else %}false{% endif %}" aria-label="{% if is_expanded %}{{ ui.collapse_section | default: 'Collapse section' | escape }}{% else %}{{ ui.expand_section | default: 'Expand section' | escape }}{% endif %}: {{ sidebar_full | escape }}" title="{% if is_expanded %}{{ ui.collapse_section | default: 'Collapse section' | escape }}{% else %}{{ ui.expand_section | default: 'Expand section' | escape }}{% endif %}">{% if is_expanded %}-{% else %}+{% endif %}</button>
       {% endif %}
-      <a class="sidebar-link{% if page.url == sidebar_item_url %} is-current{% endif %}{% if is_current_section %} is-current-section{% endif %}{% if is_fixed_home_root %} sidebar-link-root-topic{% endif %}" href="{{ sidebar_item_url | relative_url }}" title="{{ sidebar_full | escape }}" aria-label="{{ ui.open_report | default: 'Read more' | escape }}: {{ sidebar_full | escape }}" data-sidebar-search="{{ sidebar_title | downcase | escape }} {{ sidebar_full | downcase | escape }}"{% if page.url == sidebar_item_url %} aria-current="page"{% elsif is_current_section %} aria-current="location"{% endif %}>{{ sidebar_title | escape }}</a>
+      {% comment %}No aria-label: the visible sidebar text already names the link, and
+        a "Read more: <title>" override drops the visible label from the
+        accessible name (axe label-content-name-mismatch, WCAG 2.5.3). The
+        title attribute keeps the full section name as a tooltip.{% endcomment %}
+      <a class="sidebar-link{% if page.url == sidebar_item_url %} is-current{% endif %}{% if is_current_section %} is-current-section{% endif %}{% if is_fixed_home_root %} sidebar-link-root-topic{% endif %}" href="{{ sidebar_item_url | relative_url }}" title="{{ sidebar_full | escape }}" data-sidebar-search="{{ sidebar_title | downcase | escape }} {{ sidebar_full | downcase | escape }}"{% if page.url == sidebar_item_url %} aria-current="page"{% elsif is_current_section %} aria-current="location"{% endif %}>{{ sidebar_title | escape }}</a>
       {% if has_children %}
         {% assign next_level = tree_level | plus: 1 %}
         <div class="sidebar-children" data-sidebar-children>

@@ -40,14 +40,14 @@ social_preview_contact_sheet_enabled: true
 native_share_enabled: true
 article_schema_enabled: true
 baseurl: ""
-url: "http://ufo-archive-files.branchoria.com"
+url: "https://ufo-archive-files.branchoria.com"
 ui_priority: 'home-first'
 homepage_audience_mode: 'production'
 homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'cluster'
 hierarchy_viz_mode: 'tree-diagram'
-ui_bundle_version: 'build-1797813779'
+ui_bundle_version: 'build-1797820029'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''

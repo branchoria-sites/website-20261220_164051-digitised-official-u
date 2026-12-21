@@ -23,7 +23,7 @@
   var CSS = [
     ".pxi-panel{border:1px solid var(--border,var(--card-border,#d0d7de));border-radius:10px;padding:1rem 1.1rem;margin:1.6rem 0;background:var(--surface,var(--card-bg,#fff));color:var(--text,inherit)}",
     ".pxi-panel h2,.pxi-panel h3{margin:0 0 .5rem;font-size:1.05rem;line-height:1.3;color:var(--text,inherit)}",
-    ".pxi-kicker{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6b7280);margin-bottom:.35rem}",
+    ".pxi-kicker{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6b7280);margin-bottom:.35rem}",
     ".pxi-muted{color:var(--muted,#6b7280);font-size:.9rem}",
     ".pxi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;margin:.8rem 0}",
     ".pxi-stat{border:1px solid var(--border,var(--card-border,#d0d7de));border-radius:8px;padding:.6rem .7rem;background:var(--surface-alt,transparent)}",
@@ -50,11 +50,25 @@
     ".pxi-claims li[data-m=inference]{border-left-color:#9a6700}",
     ".pxi-claims li[data-m=disputed]{border-left-color:#cf222e}",
     ".pxi-claims li[data-m=speculation]{border-left-color:#8250df}",
-    ".pxi-badge{display:inline-block;font-size:.68rem;letter-spacing:.04em;text-transform:uppercase;padding:.05rem .4rem;border-radius:4px;margin-right:.4rem;border:1px solid currentColor}",
+    ".pxi-badge{display:inline-block;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;padding:.05rem .4rem;border-radius:4px;margin-right:.4rem;border:1px solid currentColor}",
+    // Badge ink comes from these rules, not an inline style: each colour holds
+    // >=4.5:1 on the light surface, and the dark-theme pair holds the same on
+    // the dark panel surface (the inline mid-tones failed color-contrast).
+    ".pxi-badge[data-m=reported_fact]{color:#116329}",
+    ".pxi-badge[data-m=inference]{color:#7a4d00}",
+    ".pxi-badge[data-m=disputed]{color:#a40e26}",
+    ".pxi-badge[data-m=speculation]{color:#6639ba}",
+    ".pxi-badge[data-m=statement]{color:#57606a}",
+    ":root[data-theme=dark] .pxi-badge[data-m=reported_fact]{color:#56d364}",
+    ":root[data-theme=dark] .pxi-badge[data-m=inference]{color:#e3b341}",
+    ":root[data-theme=dark] .pxi-badge[data-m=disputed]{color:#ff7b72}",
+    ":root[data-theme=dark] .pxi-badge[data-m=speculation]{color:#d2a8ff}",
+    ":root[data-theme=dark] .pxi-badge[data-m=statement]{color:#b1bac4}",
     ".pxi-src{font-size:.78rem;margin-top:.2rem}",
-    ".pxi-src a{word-break:break-all;color:var(--accent,#2f6feb)}",
+    // 24px minimum target (WCAG 2.5.8): the source links sat ~18px tall.
+    ".pxi-src a{display:inline-block;word-break:break-all;color:var(--accent,#2f6feb);min-height:24px;line-height:1.5;padding:.15rem .3rem}",
     ".pxi-graph{width:100%;height:auto;max-height:420px;display:block}",
-    ".pxi-graph text{font-size:11px;fill:var(--text,currentColor)}",
+    ".pxi-graph text{font-size:12px;fill:var(--text,currentColor)}",
     ".pxi-graph a{cursor:pointer}",
     "@media (max-width:640px){.pxi-panel{padding:.8rem}.pxi-stat b{font-size:1.25rem}}"
   ].join("\n");
@@ -64,6 +78,8 @@
     document.head.appendChild(s);
   }
 
+  // Swatch fills for the distribution bar segments only; badge ink is set by
+  // the data-m CSS rules above so it meets contrast in both themes.
   var MODALITY_COLORS = {
     reported_fact: "#1a7f37", inference: "#9a6700", disputed: "#cf222e",
     speculation: "#8250df", statement: "#8c959f"
@@ -124,7 +140,7 @@
       matching.slice(0, 40).forEach(function (c) {
           var li = el("li"); li.setAttribute("data-m", c.modality);
           var badge = el("span", "pxi-badge", MODALITY_LABELS[c.modality] || c.modality);
-          badge.style.color = MODALITY_COLORS[c.modality] || "inherit";
+          badge.setAttribute("data-m", c.modality);
           li.appendChild(badge);
           li.appendChild(document.createTextNode(c.text));
           var src = el("div", "pxi-src");
@@ -202,7 +218,11 @@
     var svgNS = "http://www.w3.org/2000/svg";
     var svg = document.createElementNS(svgNS, "svg");
     svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("class", "pxi-graph");
-    svg.setAttribute("role", "img");
+    // role="group", not "img": the graph's node labels are real links, and an
+    // img role makes its children presentational while still exposing them
+    // (axe nested-interactive). A labelled group keeps both the summary and
+    // the keyboard-reachable nodes.
+    svg.setAttribute("role", "group");
     svg.setAttribute("aria-label", "Site relationship graph: " + pages.length + " articles and " + topDomains.length + " source domains");
     var pos = {};
     // Separate rings: article nodes inside, source domains on a wider ellipse.
@@ -252,7 +272,7 @@
       return false;
     }
     function placeLabel(p, text, size, preferTop) {
-      var w = text.length * Math.max(size, 11) * 0.68;
+      var w = text.length * Math.max(size, 12) * 0.68;
       var order = preferTop
         ? [[0, -(p.r + 10), "middle"], [0, p.r + 15, "middle"], [p.r + 6, 4, "start"], [-(p.r + 6), 4, "end"]]
         : [[0, p.r + 15, "middle"], [0, -(p.r + 10), "middle"], [p.r + 6, 4, "start"], [-(p.r + 6), 4, "end"]];
@@ -287,7 +307,7 @@
       c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", p.r);
       c.setAttribute("fill", "#2f6feb"); g.appendChild(c);
       var lbl = (n.label || n.id); lbl = lbl.length > 26 ? lbl.slice(0, 25) + "\u2026" : lbl;
-      addText(g, placeLabel(p, lbl, 11, false), lbl, 11);
+      addText(g, placeLabel(p, lbl, 12, false), lbl, 12);
       svg.appendChild(g);
     });
     topDomains.forEach(function (d) {
@@ -298,7 +318,7 @@
       c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", p.r);
       c.setAttribute("fill", "#8250df"); g.appendChild(c);
       var lbl = d + " (" + domainCount[d] + ")";
-      addText(g, placeLabel(p, lbl, 10, p.y < cy), lbl, 10);
+      addText(g, placeLabel(p, lbl, 12, p.y < cy), lbl, 12);
       svg.appendChild(g);
     });
     panel.appendChild(svg);

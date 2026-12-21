@@ -21,7 +21,7 @@
 
   var CSS = [
     ".pxc-panel{border:1px solid var(--border,var(--card-border,#d0d7de));border-radius:10px;padding:1rem 1.1rem;margin:1.6rem 0;background:var(--surface,var(--card-bg,#fff));color:var(--text,inherit)}",
-    ".pxc-kicker{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6b7280);margin-bottom:.35rem}",
+    ".pxc-kicker{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6b7280);margin-bottom:.35rem}",
     ".pxc-panel h2{margin:0 0 .4rem;font-size:1.05rem;line-height:1.3}",
     ".pxc-muted{color:var(--muted,#6b7280);font-size:.9rem}",
     ".pxc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.75rem;margin:.8rem 0}",

@@ -1087,11 +1087,6 @@
         var pageUrl = String((node && node.url) || "#");
         var fullLabel = getFullLabel(node);
         var genericReadMoreLabel = getUiString("open-report", "Read more");
-        // The static renderer composes the accessible names from the
-        // catalog's open_child_report with a punctuation connector ("{label}:
-        // {full_label}"), so the hydration path resolves the same key and the
-        // same connector instead of re-hardcoding English.
-        var openPageLabel = getUiString("open_child_report", "Open page");
         // The server resolves the destination-aware CTA (stage3_card_cta_specificity)
         // and ships it per node; absent it, keep the generic label and its aria suffix.
         var ctaText = String((node && node.cta_text) || "").trim();
@@ -1103,7 +1098,9 @@
         var link = makeNode("a", "ct-node-link home-vertical-primary-link");
         link.href = pageUrl;
         link.title = fullLabel;
-        link.setAttribute("aria-label", openPageLabel + ": " + fullLabel);
+        // No aria-label: the link's visible content (label, full title,
+        // summary) names it, matching the static renderer. An "Open page: ..."
+        // override hid the visible text from the accessible name (WCAG 2.5.3).
 
         var imageSrc = getNodeImage(node);
         if (imageSrc && sizeClass !== "ct-node-xs") {
@@ -1190,9 +1187,11 @@
         }
 
         if (pageUrl && pageUrl !== "#") {
-          card.setAttribute("tabindex", "0");
-          card.setAttribute("role", "link");
-          card.setAttribute("aria-label", openPageLabel + ": " + fullLabel);
+          // Pointer convenience only: the card already holds real links (the
+          // primary link and the read-more CTA), so it gets no role="link" /
+          // tabindex / aria-label. A link role wrapping links is a nested
+          // interactive control, and the aria-label replaced the card's
+          // visible text in the accessible name (WCAG 2.5.3).
           card.addEventListener("click", function (event) {
             if (
               event.target
@@ -1202,13 +1201,6 @@
               return;
             }
             window.location.assign(pageUrl);
-          });
-          card.addEventListener("keydown", function (event) {
-            var key = String(event.key || "");
-            if (key === "Enter" || key === " ") {
-              event.preventDefault();
-              window.location.assign(pageUrl);
-            }
           });
         }
 
@@ -1762,42 +1754,16 @@
         return;
       }
 
-      if (!card.hasAttribute("tabindex")) {
-        card.setAttribute("tabindex", "0");
-      }
-      card.setAttribute("role", "link");
-      if (!card.getAttribute("aria-label")) {
-        var label = String(
-          primaryLink.getAttribute("aria-label")
-          || primaryLink.getAttribute("title")
-          || primaryLink.textContent
-          || ""
-        ).trim();
-        if (label) {
-          card.setAttribute("aria-label", label);
-        }
-      }
-
-      var navigateToCard = function () {
-        window.location.assign(href);
-      };
-
+      // Pointer convenience only: every card already carries real links (its
+      // primary link and read-more CTA), so the card stays a plain container.
+      // Giving it role="link" + tabindex wrapped links inside a link role
+      // (nested interactive controls) and its aria-label overrode the visible
+      // card text in the accessible name (axe label-content-name-mismatch).
       card.addEventListener("click", function (event) {
         if (isInteractiveTarget(event.target, card)) {
           return;
         }
-        navigateToCard();
-      });
-
-      card.addEventListener("keydown", function (event) {
-        if (isInteractiveTarget(event.target, card)) {
-          return;
-        }
-        var key = String(event.key || "");
-        if (key === "Enter" || key === " ") {
-          event.preventDefault();
-          navigateToCard();
-        }
+        window.location.assign(href);
       });
     });
   }

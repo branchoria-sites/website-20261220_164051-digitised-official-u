@@ -3,10 +3,10 @@
   "refusal_reasons": [],
   "scroll_offset": {
     "css_constructs": {
-      "custom_property_definitions": 418,
-      "declarations": 8585,
-      "rule_blocks": 2582,
-      "rules_with_declarations": 2578
+      "custom_property_definitions": 419,
+      "declarations": 8817,
+      "rule_blocks": 2648,
+      "rules_with_declarations": 2644
     },
     "defined_custom_properties": [
       "--accent",
@@ -124,6 +124,7 @@
       "--radius-pill",
       "--reading-font-size",
       "--reading-heading-scale",
+      "--rs-gap",
       "--shadow-soft",
       "--sidebar-left-track",
       "--sidebar-left-track-solo",
@@ -178,6 +179,7 @@
     "fixed_width_violations": 0,
     "long_word_policy_contexts": [
       "blockquote",
+      "dd",
       "h1",
       "p",
       "td",
@@ -185,7 +187,7 @@
     ],
     "long_word_policy_present": true,
     "page_overflow_clip_present": true,
-    "rule_count": 2565,
+    "rule_count": 2631,
     "schema_version": 2,
     "small_phone_viewport_px": 320,
     "text_contexts": [
