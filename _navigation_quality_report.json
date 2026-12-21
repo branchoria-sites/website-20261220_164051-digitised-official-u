@@ -1,0 +1,508 @@
+{
+  "generated_at_utc": "2026-12-21T00:43:48.471032Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 5,
+    "visible_pages": 5,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 12,
+    "inline_internal_target_page_count": 4,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 5,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.4,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 16,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 5,
+    "visible_pages_with_related_report_panel": 4,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 80.0,
+    "average_related_report_links_per_visible_page": 3.2,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 46
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "title": "All Topics",
+        "permalink": "/digitised-official-ufo-archives-around-the-world/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "title": "All Topics",
+        "permalink": "/digitised-official-ufo-archives-around-the-world/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "title": "GEIPAN Database",
+        "permalink": "/inside-geipan-frances-official-case/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "title": "Blue Book Files",
+        "permalink": "/blue-book-files/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "title": "Access and FOIA",
+        "permalink": "/why-the-ufo-file-you-want-is-still/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7",
+        "title": "Where Official UFO Files Survive, and What They Actually Hold",
+        "permalink": "/digitised-official-ufo-archives-around/",
+        "inline_inbound_count": 1
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "title": "All Topics",
+        "permalink": "/digitised-official-ufo-archives-around-the-world/contents/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7",
+        "title": "Where Official UFO Files Survive, and What They Actually Hold",
+        "permalink": "/digitised-official-ufo-archives-around/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "title": "Access and FOIA",
+        "permalink": "/why-the-ufo-file-you-want-is-still/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "title": "GEIPAN Database",
+        "permalink": "/inside-geipan-frances-official-case/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "title": "Blue Book Files",
+        "permalink": "/blue-book-files/",
+        "related_panel_inbound_count": 3
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "child"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "child"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "child"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "child"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "parent"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "sibling"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "sibling"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "ancestor"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "parent"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "sibling"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "sibling"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "ancestor"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "parent"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "sibling"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "sibling"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "ancestor"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "parent"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "ancestor"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "related_report"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+        "to": "Digitised_official_UFO_archives_ar_e23dd7_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

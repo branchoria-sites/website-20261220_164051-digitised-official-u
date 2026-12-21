@@ -1,0 +1,517 @@
+{
+  "site_id": "l1-20261220-d-ufo-archives",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Digitised_official_UFO_archives_ar_e23dd7.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Where Official UFO Files Survive, and What They Actually Hold",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 921,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1066,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2338,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The United States: Project Blue Book is the anchor, not the whole record",
+            "position": 6352,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Britain: the MoD files are the most usable national set",
+            "position": 22601,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "France: GEIPAN turns official casework into a public database",
+            "position": 28197,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Canada, Australia and New Zealand: good finding aids, uneven digitisation",
+            "position": 32101,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Brazil and Chile: official portals with different publication cultures",
+            "position": 37395,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the archives do not give you",
+            "position": 43098,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to search an official UFO archive without wasting time",
+            "position": 45306,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 54753,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Large They're Here Bob Lazar Story UFO UAP Flying Saucer Area 51 Wall Art Poster",
+            "position": 61013,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 66858,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Over Desert Highway Sci-Fi Abduction Poster Print Framed Canvas Wall Art",
+            "position": 72220,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO TV Show Poster T-shirt",
+            "position": 78459,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 83375,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why the UFO File You Want Is Still Closed, and How to Ask",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 914,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1059,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2372,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Decide first: download, visit, or request",
+            "position": 6096,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A catalogue entry is a promise of a record, not a copy",
+            "position": 16700,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Closed files, redactions and the exemptions that keep them shut",
+            "position": 25197,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to request a UFO file without wasting a year",
+            "position": 38937,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading rooms, archive staff and declassification routes",
+            "position": 54468,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a successful request can and cannot deliver",
+            "position": 65990,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 71835,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 77567,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO TV Show Poster T-shirt",
+            "position": 82817,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Poster, Alien Abduction Wall Art, Retro Sci Fi A4 Holographic Print LGBTQ+",
+            "position": 88628,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large They're Here Bob Lazar Story UFO UAP Flying Saucer Area 51 Wall Art Poster",
+            "position": 94018,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 99000,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Inside GEIPAN: France's Official Case Database, Open to All",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 916,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1061,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2366,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What GEIPAN is, and why it is not an archive in the usual sense",
+            "position": 6116,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The A–D scale: how CNES turns testimony into a category",
+            "position": 16044,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Anonymisation decides how much of a file you will ever see",
+            "position": 22799,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading a GEIPAN case in French: what each document means",
+            "position": 26850,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Not the whole story",
+            "position": 32614,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a live database shows that frozen archives cannot",
+            "position": 35818,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Limits, and where to go when GEIPAN has no answer",
+            "position": 41875,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 48994,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Area 51 Aliens UFO Art Poster A3 Size",
+            "position": 55168,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Poster, Alien Abduction Wall Art, Retro Sci Fi A4 Holographic Print LGBTQ+",
+            "position": 61006,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO TV Show Poster T-shirt",
+            "position": 66270,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 72049,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 76034,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Digitised_official_UFO_archives_ar_e23dd7_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Digitised official UFO archives around the world: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Digitised official UFO archives around the world",
+            "position": 70,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Project Blue Book Online: What You Can Read and Download",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1073,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1218,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2551,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Start with the free NARA catalogue, not a subscription",
+            "position": 9415,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Record Group 341 actually holds",
+            "position": 20743,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "What is digitised, and what is only described",
+            "position": 28468,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Finding a specific Blue Book case without guessing",
+            "position": 34905,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Cross-checking Blue Book against other American releases",
+            "position": 46229,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the Blue Book files can and cannot settle",
+            "position": 59296,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 64803,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "UFO Poster, Alien Abduction Wall Art, Retro Sci Fi A4 Holographic Print LGBTQ+",
+            "position": 70567,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Area 51 Aliens UFO Art Poster A3 Size",
+            "position": 75871,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large They're Here Bob Lazar Story UFO UAP Flying Saucer Area 51 Wall Art Poster",
+            "position": 82205,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "I Want To Believe UFO Poster Giclée Fine Art Heavyweight Print",
+            "position": 88050,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 92035,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

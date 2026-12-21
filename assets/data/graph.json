@@ -1,0 +1,1370 @@
+{
+ "nodes": [
+  {
+   "id": "/digitised-official-ufo-archives-around/",
+   "label": "Where Official UFO Files Survive, and What They Actually Hold",
+   "kind": "page",
+   "words": 1348
+  },
+  {
+   "id": "/why-the-ufo-file-you-want-is-still/",
+   "label": "Why the UFO File You Want Is Still Closed, and How to Ask",
+   "kind": "page",
+   "words": 1465
+  },
+  {
+   "id": "/inside-geipan-frances-official-case/",
+   "label": "Inside GEIPAN: France's Official Case Database, Open to All",
+   "kind": "page",
+   "words": 1564
+  },
+  {
+   "id": "/blue-book-files/",
+   "label": "Project Blue Book Online: What You Can Read and Download",
+   "kind": "page",
+   "words": 1320
+  }
+ ],
+ "edges": [
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "/blue-book-files/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "/inside-geipan-frances-official-case/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "/why-the-ufo-file-you-want-is-still/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://cnes.fr/en/projects/geipan",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://catalog.archives.gov/search?q=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.archives.gov/research/topics/uaps",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.fold3.com/publication/19/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.ancestry.com/search/collections/1355/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.cia.gov/readingroom/search/site/ufo",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://science.nasa.gov/uap/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://discovery.nationalarchives.gov.uk/results/r?_q=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.gov.uk/government/collections/ufo-files",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.gov.uk/government/publications/ufo-reports-in-the-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.gov.uk/government/collections/ufo-files",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://cnes.fr/en/projects/geipan",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.data.gouv.fr/fr/datasets/geipan/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.fab.mil.br/ovni",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?q=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.naa.gov.au/help-your-research/fact-sheets/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://archway.archives.govt.nz/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://natlib.govt.nz/records?text=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://geipan.cnrs.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.gov.br/arquivonacional/pt-br",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.dgac.gob.cl/sefaa/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.dgac.gob.cl/cefaa/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.belspo.be/belspo/home/publ/pub_ostc/SSP/rappSSP_en.stm",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://sok.riksarkivet.se/?Sokord=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.theblackvault.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "http://bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.governmentattic.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://catalog.archives.gov/search?q=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://discovery.nationalarchives.gov.uk/results/r?_q=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://discovery.nationalarchives.gov.uk/results/r?_q=UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.naa.gov.au/help-your-research/fact-sheets/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/digitised-official-ufo-archives-around/",
+   "target": "http://bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "/blue-book-files/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "/digitised-official-ufo-archives-around/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "/inside-geipan-frances-official-case/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.gov.uk/government/collections/ufo-files",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://discovery.nationalarchives.gov.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.cia.gov/readingroom/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://catalog.archives.gov/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://catalog.archives.gov/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://discovery.nationalarchives.gov.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.gov.uk/government/collections/ufo-files",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://catalog.archives.gov/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://discovery.nationalarchives.gov.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.gov.uk/government/collections/ufo-files",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/section/40",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/section/26",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/section/24",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/contents",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/about/our-role/transparency/20-year-rule/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/foi/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/declassification/mdr",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://catalog.archives.gov/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://discovery.nationalarchives.gov.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.cia.gov/readingroom/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.cia.gov/readingroom/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.fbi.gov/services/records-management/foia",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/foi/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.cia.gov/readingroom/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/foi/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/declassification/mdr",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.oaic.gov.au/freedom-of-information",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.ombudsman.parliament.nz/resources/guide-official-information-act",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.cada.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.foia.gov/how-to.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/why-the-ufo-file-you-want-is-still/",
+   "target": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "/blue-book-files/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "/digitised-official-ufo-archives-around/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "/why-the-ufo-file-you-want-is-still/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.cnes.fr/en/projects/geipan",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/Claude_Poher",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.gendarmerie.interieur.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/Gendarmerie_nationale_(France)",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.ecologie.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://meteofrance.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.defense.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.cnes.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.cnil.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.gendarmerie.interieur.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://science.nasa.gov/uap/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.data.gouv.fr/fr/search/?q=geipan",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.data.gouv.fr/fr/organizations/cnes/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.geipan.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.defense.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.servicehistorique.sga.defense.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.archives-nationales.culture.gouv.fr/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/Rapport_COMETA",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://en.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/inside-geipan-frances-official-case/",
+   "target": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "/digitised-official-ufo-archives-around/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "/inside-geipan-frances-official-case/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "/why-the-ufo-file-you-want-is-still/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/microfilm",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.fold3.com/publication/19/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.ancestry.com/search/collections/1355/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/catalog/help/search-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.fold3.com/publication/19/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.ancestry.com/search/collections/1355/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/catalog/help/search-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/catalog/help/search-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=T1206",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/topics/uaps",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/catalog/help/search-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/microfilm",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.fold3.com/publication/19/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.ancestry.com/search/collections/1355/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/catalog/help/search-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/microfilm",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=T1206",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.theblackvault.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.governmentattic.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.cia.gov/readingroom/search/site/ufo",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://science.nasa.gov/uap/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.archives.gov/research/catalog/help/search-tips",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.theblackvault.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/blue-book-files/",
+   "target": "https://www.governmentattic.org/",
+   "kind": "cites"
+  }
+ ]
+}

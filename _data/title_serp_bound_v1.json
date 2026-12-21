@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 5,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Digitised_official_UFO_archives_ar_e23dd7",
+   "title": "Where Official UFO Files Survive, and What They Actually Hold",
+   "char_count": 61,
+   "bound": 60,
+   "derived_serp_title": "Where Official UFO Files Survive, and What They Actually",
+   "seo_title_set": true
+  }
+ ]
+}

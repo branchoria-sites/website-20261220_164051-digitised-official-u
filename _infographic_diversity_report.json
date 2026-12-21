@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-12-21T00:43:48.452135Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 4,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Digitised_official_UFO_archives_ar_e23dd7_index",
+      "title": "Digitised official UFO archives around the world: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Digitised_official_UFO_archives_ar_e23dd7",
+      "title": "Where Official UFO Files Survive, and What They Actually Hold",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "grid_stats"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "data"
+      ],
+      "titles": [
+        "Searching Official UFO Archives",
+        "National UFO Archive Models",
+        "US Project Blue Book Statistics"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c",
+      "title": "Why the UFO File You Want Is Still Closed, and How to Ask",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "tug_of_war",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "other",
+        "summary"
+      ],
+      "titles": [
+        "FOIA Request Workflow for UFO Records",
+        "Archive Access vs. FOIA Requests",
+        "Common FOIA Exemptions for UFO Files"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627",
+      "title": "Inside GEIPAN: France's Official Case Database, Open to All",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "cards_grid",
+        "quadrant"
+      ],
+      "roles": [
+        "process",
+        "summary",
+        "comparison"
+      ],
+      "titles": [
+        "Evolution of French GEIPAN Records",
+        "GEIPAN A–D Classification Scale",
+        "GEIPAN vs. Frozen Archives"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41",
+      "title": "Project Blue Book Online: What You Can Read and Download",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "myth_facts",
+        "comparison_columns"
+      ],
+      "roles": [
+        "process",
+        "myth_busting",
+        "comparison"
+      ],
+      "titles": [
+        "Navigating NARA Project Blue Book Records",
+        "Blue Book vs. Agency Releases",
+        "Project Blue Book Statistics"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.429,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

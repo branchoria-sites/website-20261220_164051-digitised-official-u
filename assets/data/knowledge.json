@@ -1,0 +1,3130 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 4,
+ "source_count": 84,
+ "pages": [
+  {
+   "url": "/digitised-official-ufo-archives-around/",
+   "title": "Where Official UFO Files Survive, and What They Actually Hold",
+   "description": "There is no single global, searchable archive of official UFO records.",
+   "word_count": 1348,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The United States: [Project Blue Book]({{ 'blue-book-files/' | relative_url }}) is the anchor, not the whole record"
+    },
+    {
+     "level": 2,
+     "text": "Britain: the MoD files are the most usable national set"
+    },
+    {
+     "level": 2,
+     "text": "France: GEIPAN turns official casework into a public database"
+    },
+    {
+     "level": 2,
+     "text": "Canada, Australia and New Zealand: good finding aids, uneven digitisation"
+    },
+    {
+     "level": 2,
+     "text": "Brazil and Chile: official portals with different publication cultures"
+    },
+    {
+     "level": 2,
+     "text": "What the archives do not give you"
+    },
+    {
+     "level": 2,
+     "text": "How to search an official UFO archive without wasting time"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 57,
+   "unique_sources": 39,
+   "modality_counts": {
+    "statement": 27,
+    "reported_fact": 8,
+    "speculation": 3,
+    "inference": 1
+   }
+  },
+  {
+   "url": "/why-the-ufo-file-you-want-is-still/",
+   "title": "Why the UFO File You Want Is Still Closed, and How to Ask",
+   "description": "Redaction, closure periods and agency filing systems decide what a reader can actually see, and a freedom-of-information request often does more than a search",
+   "word_count": 1465,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Decide first: download, visit, or request"
+    },
+    {
+     "level": 2,
+     "text": "A catalogue entry is a promise of a record, not a copy"
+    },
+    {
+     "level": 2,
+     "text": "Closed files, redactions and the exemptions that keep them shut"
+    },
+    {
+     "level": 2,
+     "text": "How to request a UFO file without wasting a year"
+    },
+    {
+     "level": 2,
+     "text": "Reading rooms, archive staff and declassification routes"
+    },
+    {
+     "level": 2,
+     "text": "What a successful request can and cannot deliver"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 78,
+   "unique_sources": 27,
+   "modality_counts": {
+    "statement": 38,
+    "inference": 3,
+    "speculation": 4,
+    "reported_fact": 3
+   }
+  },
+  {
+   "url": "/inside-geipan-frances-official-case/",
+   "title": "Inside GEIPAN: France's Official Case Database, Open to All",
+   "description": "GEIPAN publishes anonymised investigation reports through the national space agency, making it the closest thing to a working official UFO database.",
+   "word_count": 1564,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What GEIPAN is, and why it is not an archive in the usual sense"
+    },
+    {
+     "level": 2,
+     "text": "The A–D scale: how CNES turns testimony into a category"
+    },
+    {
+     "level": 2,
+     "text": "Anonymisation decides how much of a file you will ever see"
+    },
+    {
+     "level": 2,
+     "text": "Reading a GEIPAN case in French: what each document means"
+    },
+    {
+     "level": 3,
+     "text": "Not the whole story"
+    },
+    {
+     "level": 2,
+     "text": "What a live database shows that frozen archives cannot"
+    },
+    {
+     "level": 2,
+     "text": "Limits, and where to go when GEIPAN has no answer"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 54,
+   "unique_sources": 22,
+   "modality_counts": {
+    "statement": 25,
+    "reported_fact": 6,
+    "inference": 5,
+    "disputed": 1,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/blue-book-files/",
+   "title": "Project Blue Book Online: What You Can Read and Download",
+   "description": "The Air Force's Blue Book series is the best-known official UFO record set, but free catalogue entries often stop short of a downloadable case file.",
+   "word_count": 1320,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Start with the free NARA catalogue, not a subscription"
+    },
+    {
+     "level": 2,
+     "text": "What Record Group 341 actually holds"
+    },
+    {
+     "level": 3,
+     "text": "What is digitised, and what is only described"
+    },
+    {
+     "level": 2,
+     "text": "Finding a specific Blue Book case without guessing"
+    },
+    {
+     "level": 2,
+     "text": "Cross-checking Blue Book against other American releases"
+    },
+    {
+     "level": 2,
+     "text": "What the Blue Book files can and cannot settle"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 67,
+   "unique_sources": 25,
+   "modality_counts": {
+    "statement": 30,
+    "reported_fact": 3,
+    "speculation": 1,
+    "inference": 1
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://www.archives.gov/research/military/air-force/ufos",
+   "label": "National Archives and Records Administration (US), “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026",
+   "domain": "archives.gov",
+   "cited_by": 21
+  },
+  {
+   "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+   "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026",
+   "domain": "justice.gov",
+   "cited_by": 16
+  },
+  {
+   "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+   "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026",
+   "domain": "nationalarchives.gov.uk",
+   "cited_by": 13
+  },
+  {
+   "href": "https://www.geipan.fr/",
+   "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026",
+   "domain": "geipan.fr",
+   "cited_by": 13
+  },
+  {
+   "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+   "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026",
+   "domain": "fr.wikipedia.org",
+   "cited_by": 9
+  },
+  {
+   "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+   "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 8
+  },
+  {
+   "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+   "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026",
+   "domain": "cia.gov",
+   "cited_by": 7
+  },
+  {
+   "href": "https://www.foia.gov/how-to.html",
+   "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026",
+   "domain": "foia.gov",
+   "cited_by": 7
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/GEIPAN",
+   "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 7
+  },
+  {
+   "href": "https://vault.fbi.gov/UFO",
+   "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026",
+   "domain": "vault.fbi.gov",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+   "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026",
+   "domain": "nsa.gov",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+   "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026",
+   "domain": "esd.whs.mil",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.archives.gov/research/catalog/help/search-tips",
+   "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026",
+   "domain": "archives.gov",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.gov.uk/government/collections/ufo-files",
+   "label": "Government of the United Kingdom, “UFO files”, https://www.gov.uk/government/collections/ufo-files , accessed December 21, 2026",
+   "domain": "gov.uk",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.fold3.com/publication/19/project-blue-book",
+   "label": "Fold3, “Project Blue Book”, https://www.fold3.com/publication/19/project-blue-book , accessed December 21, 2026",
+   "domain": "fold3.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.ancestry.com/search/collections/1355/",
+   "label": "Ancestry, “Project Blue Book”, https://www.ancestry.com/search/collections/1355/ , accessed December 21, 2026",
+   "domain": "ancestry.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.aaro.mil/",
+   "label": "All-domain Anomaly Resolution Office, https://www.aaro.mil/ , accessed December 21, 2026",
+   "domain": "aaro.mil",
+   "cited_by": 4
+  },
+  {
+   "href": "https://discovery.nationalarchives.gov.uk/",
+   "label": "The National Archives (UK), Discovery, https://discovery.nationalarchives.gov.uk/ , accessed December 21, 2026",
+   "domain": "discovery.nationalarchives.gov.uk",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.cia.gov/readingroom/",
+   "label": "Central Intelligence Agency, FOIA Reading Room, https://www.cia.gov/readingroom/ , accessed December 21, 2026",
+   "domain": "cia.gov",
+   "cited_by": 4
+  },
+  {
+   "href": "https://catalog.archives.gov/",
+   "label": "National Archives and Records Administration, National Archives Catalog, https://catalog.archives.gov/ , accessed December 21, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+   "label": "National Security Agency, “NSA FOIA”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/ , accessed December 21, 2026",
+   "domain": "nsa.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://science.nasa.gov/uap/",
+   "label": "NASA, “UAP Independent Study”, https://science.nasa.gov/uap/ , accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://discovery.nationalarchives.gov.uk/results/r?_q=UFO",
+   "label": "The National Archives (UK), Discovery search for “UFO”, https://discovery.nationalarchives.gov.uk/results/r?_q=UFO , accessed December 21, 2026",
+   "domain": "discovery.nationalarchives.gov.uk",
+   "cited_by": 3
+  },
+  {
+   "href": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx",
+   "label": "National Archives of Australia, RecordSearch advanced search, https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx , accessed December 21, 2026",
+   "domain": "recordsearch.naa.gov.au",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.theblackvault.com/",
+   "label": "The Black Vault, https://www.theblackvault.com/ , accessed December 21, 2026",
+   "domain": "theblackvault.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.governmentattic.org/",
+   "label": "GovernmentAttic, https://www.governmentattic.org/ , accessed December 21, 2026",
+   "domain": "governmentattic.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+   "label": "UK Legislation, Freedom of Information Act 2000, section 21, https://www.legislation.gov.uk/ukpga/2000/36/section/21 , accessed December 21, 2026",
+   "domain": "legislation.gov.uk",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.nationalarchives.gov.uk/foi/",
+   "label": "The National Archives (UK), “Freedom of Information Act”, https://www.nationalarchives.gov.uk/foi/ , accessed December 21, 2026",
+   "domain": "nationalarchives.gov.uk",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+   "label": "National Archives and Records Administration, “Record Group 341, Records of Headquarters U.S. Air Force (Air Staff)”, https://www.archives.gov/research/guide-fed-records/groups/341.html , accessed December 21, 2026",
+   "domain": "archives.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.archives.gov/research/microfilm",
+   "label": "National Archives and Records Administration, “Microfilm Publications”, https://www.archives.gov/research/microfilm , accessed December 21, 2026",
+   "domain": "archives.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+   "label": "National Archives and Records Administration, National Archives Catalog search for Record Group 341, https://catalog.archives.gov/search?q=Record%20Group%20341 , accessed December 21, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://cnes.fr/en/projects/geipan",
+   "label": "CNES, “GEIPAN”, https://cnes.fr/en/projects/geipan , accessed December 21, 2026",
+   "domain": "cnes.fr",
+   "cited_by": 2
+  },
+  {
+   "href": "https://catalog.archives.gov/search?q=UFO",
+   "label": "National Archives and Records Administration (US), Catalogue search for “UFO”, https://catalog.archives.gov/search?q=UFO , accessed December 21, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.archives.gov/research/topics/uaps",
+   "label": "National Archives and Records Administration (US), “Unidentified Anomalous Phenomena (UAP) Records”, https://www.archives.gov/research/topics/uaps , accessed December 21, 2026",
+   "domain": "archives.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.cia.gov/readingroom/search/site/ufo",
+   "label": "Central Intelligence Agency, FOIA reading room search for “UFO”, https://www.cia.gov/readingroom/search/site/ufo , accessed December 21, 2026",
+   "domain": "cia.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view",
+   "label": "Federal Bureau of Investigation, “Guy Hottel”, FBI Vault, https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view , accessed December 21, 2026",
+   "domain": "vault.fbi.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "label": "Office of the Director of National Intelligence, “Preliminary Assessment: Unidentified Aerial Phenomena”, https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf , accessed December 21, 2026",
+   "domain": "dni.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf",
+   "label": "Office of the Director of National Intelligence, “2022 Annual Report on Unidentified Aerial Phenomena”, https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf , accessed December 21, 2026",
+   "domain": "dni.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+   "label": "NASA, “UAP Independent Study Team Final Report”, https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf , accessed December 21, 2026",
+   "domain": "nasa.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.naa.gov.au/help-your-research/fact-sheets/ufos",
+   "label": "National Archives of Australia, “UFOs”, fact sheet, https://www.naa.gov.au/help-your-research/fact-sheets/ufos , accessed December 21, 2026",
+   "domain": "naa.gov.au",
+   "cited_by": 2
+  },
+  {
+   "href": "http://bluebookarchive.org/",
+   "label": "Blue Book Archive, http://bluebookarchive.org/ , accessed December 21, 2026",
+   "domain": "bluebookarchive.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.legislation.gov.uk/ukpga/2000/36/contents",
+   "label": "UK Legislation, Freedom of Information Act 2000, https://www.legislation.gov.uk/ukpga/2000/36/contents , accessed December 21, 2026",
+   "domain": "legislation.gov.uk",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.archives.gov/declassification/mdr",
+   "label": "National Archives and Records Administration, “Mandatory Declassification Review”, https://www.archives.gov/declassification/mdr , accessed December 21, 2026",
+   "domain": "archives.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.gendarmerie.interieur.gouv.fr/",
+   "label": "Gendarmerie nationale, https://www.gendarmerie.interieur.gouv.fr/ , accessed December 21, 2026",
+   "domain": "gendarmerie.interieur.gouv.fr",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.defense.gouv.fr/",
+   "label": "Ministère des Armées, https://www.defense.gouv.fr/ , accessed December 21, 2026",
+   "domain": "defense.gouv.fr",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case",
+   "label": "Wikipedia, \"Trans-en-Provence UFO case\", https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case , accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://catalog.archives.gov/search?q=T1206",
+   "label": "National Archives and Records Administration, National Archives Catalog search for “T1206”, https://catalog.archives.gov/search?q=T1206 , accessed December 21, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.gov.uk/government/publications/ufo-reports-in-the-uk",
+   "label": "Government of the United Kingdom, “UFO reports in the UK”, https://www.gov.uk/government/publications/ufo-reports-in-the-uk , accessed December 21, 2026",
+   "domain": "gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.data.gouv.fr/fr/datasets/geipan/",
+   "label": "data.gouv.fr, “GEIPAN”, https://www.data.gouv.fr/fr/datasets/geipan/ , accessed December 21, 2026",
+   "domain": "data.gouv.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://geipan.fr/",
+   "label": "GEIPAN, https://geipan.fr/ , accessed December 21, 2026",
+   "domain": "geipan.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.fab.mil.br/ovni",
+   "label": "Força Aérea Brasileira, “OVNI”, https://www.fab.mil.br/ovni , accessed December 21, 2026",
+   "domain": "fab.mil.br",
+   "cited_by": 1
+  },
+  {
+   "href": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?q=UFO",
+   "label": "Library and Archives Canada, collection search for “UFO”, https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?q=UFO , accessed December 21, 2026",
+   "domain": "recherche-collection-search.bac-lac.gc.ca",
+   "cited_by": 1
+  },
+  {
+   "href": "https://archway.archives.govt.nz/",
+   "label": "Archives New Zealand, Archway, https://archway.archives.govt.nz/ , accessed December 21, 2026",
+   "domain": "archway.archives.govt.nz",
+   "cited_by": 1
+  },
+  {
+   "href": "https://natlib.govt.nz/records?text=UFO",
+   "label": "National Library of New Zealand, records search for “UFO”, https://natlib.govt.nz/records?text=UFO , accessed December 21, 2026",
+   "domain": "natlib.govt.nz",
+   "cited_by": 1
+  },
+  {
+   "href": "https://geipan.cnrs.fr/",
+   "label": "GEIPAN, https://geipan.cnrs.fr/ , accessed December 21, 2026",
+   "domain": "geipan.cnrs.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.gov.br/arquivonacional/pt-br",
+   "label": "Arquivo Nacional (Brazil), https://www.gov.br/arquivonacional/pt-br , accessed December 21, 2026",
+   "domain": "gov.br",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.dgac.gob.cl/sefaa/",
+   "label": "Dirección General de Aeronáutica Civil (Chile), “SEFAA”, https://www.dgac.gob.cl/sefaa/ , accessed December 21, 2026",
+   "domain": "dgac.gob.cl",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.dgac.gob.cl/cefaa/",
+   "label": "Dirección General de Aeronáutica Civil (Chile), “CEFAA”, https://www.dgac.gob.cl/cefaa/ , accessed December 21, 2026",
+   "domain": "dgac.gob.cl",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.belspo.be/belspo/home/publ/pub_ostc/SSP/rappSSP_en.stm",
+   "label": "Belgian Science Policy Office, “Belgian UFO Study”, https://www.belspo.be/belspo/home/publ/pub_ostc/SSP/rappSSP_en.stm , accessed December 21, 2026",
+   "domain": "belspo.be",
+   "cited_by": 1
+  },
+  {
+   "href": "https://sok.riksarkivet.se/?Sokord=UFO",
+   "label": "Riksarkivet (Sweden), search for “UFO”, https://sok.riksarkivet.se/?Sokord=UFO , accessed December 21, 2026",
+   "domain": "sok.riksarkivet.se",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/40",
+   "label": "UK Legislation, Freedom of Information Act 2000, section 40, https://www.legislation.gov.uk/ukpga/2000/36/section/40 , accessed December 21, 2026",
+   "domain": "legislation.gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/26",
+   "label": "UK Legislation, Freedom of Information Act 2000, section 26, https://www.legislation.gov.uk/ukpga/2000/36/section/26 , accessed December 21, 2026",
+   "domain": "legislation.gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/24",
+   "label": "UK Legislation, Freedom of Information Act 2000, section 24, https://www.legislation.gov.uk/ukpga/2000/36/section/24 , accessed December 21, 2026",
+   "domain": "legislation.gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.nationalarchives.gov.uk/about/our-role/transparency/20-year-rule/",
+   "label": "The National Archives (UK), “The 20-year rule”, https://www.nationalarchives.gov.uk/about/our-role/transparency/20-year-rule/ , accessed December 21, 2026",
+   "domain": "nationalarchives.gov.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.fbi.gov/services/records-management/foia",
+   "label": "Federal Bureau of Investigation, “Freedom of Information Act”, https://www.fbi.gov/services/records-management/foia , accessed December 21, 2026",
+   "domain": "fbi.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/",
+   "label": "Information Commissioner’s Office, “Freedom of Information Act guidance”, https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/ , accessed December 21, 2026",
+   "domain": "ico.org.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy.html",
+   "label": "Government of Canada, “Access to Information and Privacy”, https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy.html , accessed December 21, 2026",
+   "domain": "canada.ca",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.oaic.gov.au/freedom-of-information",
+   "label": "Office of the Australian Information Commissioner, “Freedom of information”, https://www.oaic.gov.au/freedom-of-information , accessed December 21, 2026",
+   "domain": "oaic.gov.au",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.ombudsman.parliament.nz/resources/guide-official-information-act",
+   "label": "Office of the Ombudsman (New Zealand), “Guide to the Official Information Act”, https://www.ombudsman.parliament.nz/resources/guide-official-information-act , accessed December 21, 2026",
+   "domain": "ombudsman.parliament.nz",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.cada.fr/",
+   "label": "Commission d’accès aux documents administratifs (France), https://www.cada.fr/ , accessed December 21, 2026",
+   "domain": "cada.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.cnes.fr/en/projects/geipan",
+   "label": "CNES, GEIPAN project page, https://www.cnes.fr/en/projects/geipan , accessed December 21, 2026",
+   "domain": "cnes.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://fr.wikipedia.org/wiki/Claude_Poher",
+   "label": "Wikipédia, \"Claude Poher\", https://fr.wikipedia.org/wiki/Claude_Poher , accessed December 21, 2026",
+   "domain": "fr.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://fr.wikipedia.org/wiki/Gendarmerie_nationale_(France)",
+   "label": "Wikipédia, \"Gendarmerie nationale (France)\", https://fr.wikipedia.org/wiki/Gendarmerie_nationale_(France) , accessed December 21, 2026",
+   "domain": "fr.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.ecologie.gouv.fr/",
+   "label": "Ministère de la Transition écologique, Direction générale de l'aviation civile, https://www.ecologie.gouv.fr/ , accessed December 21, 2026",
+   "domain": "ecologie.gouv.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://meteofrance.com/",
+   "label": "Météo-France, https://meteofrance.com/ , accessed December 21, 2026",
+   "domain": "meteofrance.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.cnes.fr/",
+   "label": "CNES, Centre national d'études spatiales, https://www.cnes.fr/ , accessed December 21, 2026",
+   "domain": "cnes.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.cnil.fr/",
+   "label": "Commission nationale de l'informatique et des libertés, CNIL, https://www.cnil.fr/ , accessed December 21, 2026",
+   "domain": "cnil.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+   "label": "Wikipedia, \"Unidentified flying object\", https://en.wikipedia.org/wiki/Unidentified_flying_object , accessed December 21, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.data.gouv.fr/fr/search/?q=geipan",
+   "label": "data.gouv.fr, Search for GEIPAN datasets, https://www.data.gouv.fr/fr/search/?q=geipan , accessed December 21, 2026",
+   "domain": "data.gouv.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.data.gouv.fr/fr/organizations/cnes/",
+   "label": "data.gouv.fr, CNES organisation page, https://www.data.gouv.fr/fr/organizations/cnes/ , accessed December 21, 2026",
+   "domain": "data.gouv.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.servicehistorique.sga.defense.gouv.fr/",
+   "label": "Service historique de la Défense, https://www.servicehistorique.sga.defense.gouv.fr/ , accessed December 21, 2026",
+   "domain": "servicehistorique.sga.defense.gouv.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.archives-nationales.culture.gouv.fr/",
+   "label": "Archives nationales (France), https://www.archives-nationales.culture.gouv.fr/ , accessed December 21, 2026",
+   "domain": "archives-nationales.culture.gouv.fr",
+   "cited_by": 1
+  },
+  {
+   "href": "https://fr.wikipedia.org/wiki/Rapport_COMETA",
+   "label": "Wikipédia, \"Rapport COMETA\", https://fr.wikipedia.org/wiki/Rapport_COMETA , accessed December 21, 2026",
+   "domain": "fr.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://bluebookarchive.org/",
+   "label": "Blue Book Archive, https://bluebookarchive.org/ , accessed December 21, 2026",
+   "domain": "bluebookarchive.org",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Recent official terminology often uses UAP, meaning unidentified anomalous phenomena, alongside the older term UFO.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6,
+    18,
+    29
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration (US), “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 29,
+     "href": "https://cnes.fr/en/projects/geipan",
+     "domain": "cnes.fr",
+     "label": "CNES, “GEIPAN”, https://cnes.fr/en/projects/geipan , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "NARA describes the microfilm publication and states that the Air Force recorded 12,618 sightings between 1947 and 1969, of which 701 remained unidentified. The records are in Record Group 341, Records of Headquarters US Air Force (Air Staff), and are available on microfilm publication T1206. NARA’s online catalogue provides free descriptions and some digital objects, and it now has a dedicated page for UAP-related records. The full Blue Book microfilm is also available through Fold3 and Ancestry, but those are subscription services, which matters for anyone who needs to read beyond catalogue entries.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration (US), “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=UFO",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration (US), Catalogue search for “UFO”, https://catalog.archives.gov/search?q=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.archives.gov/research/topics/uaps",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration (US), “Unidentified Anomalous Phenomena (UAP) Records”, https://www.archives.gov/research/topics/uaps , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.fold3.com/publication/19/project-blue-book",
+     "domain": "fold3.com",
+     "label": "Fold3, “Project Blue Book”, https://www.fold3.com/publication/19/project-blue-book , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.ancestry.com/search/collections/1355/",
+     "domain": "ancestry.com",
+     "label": "Ancestry, “Project Blue Book”, https://www.ancestry.com/search/collections/1355/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "The CIA’s FOIA reading room hosts a curated collection called “UFOs: Fact or Fiction?” and a searchable database of released documents. The FBI’s Vault has a UFO page and includes the 1950 Guy Hottel memo, a document that is often cited in Roswell discussions but which repeats a second-hand claim rather than supplying direct evidence. The National Security Agency has a small historical release of UFO documents and a general FOIA page. The Department of Defense maintains a FOIA reading room, while the All-domain Anomaly Resolution Office (AARO) is the current official UAP office. More recent material includes the Office of the Director of National Intelligence’s preliminary UAP assessment and annual report, and NASA’s independent UAP study.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.cia.gov/readingroom/search/site/ufo",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, FOIA reading room search for “UFO”, https://www.cia.gov/readingroom/search/site/ufo , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “Guy Hottel”, FBI Vault, https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view , accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “NSA FOIA”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+     "domain": "esd.whs.mil",
+     "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "All-domain Anomaly Resolution Office, https://www.aaro.mil/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "Office of the Director of National Intelligence, “Preliminary Assessment: Unidentified Aerial Phenomena”, https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf , accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf",
+     "domain": "dni.gov",
+     "label": "Office of the Director of National Intelligence, “2022 Annual Report on Unidentified Aerial Phenomena”, https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf , accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://science.nasa.gov/uap/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, “UAP Independent Study”, https://science.nasa.gov/uap/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+     "domain": "nasa.gov",
+     "label": "NASA, “UAP Independent Study Team Final Report”, https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "It explains which defence and air-force record series are relevant and how to search them. The National Archives’ Discovery catalogue allows searches for “UFO” across catalogue descriptions and digitised items. The UK government’s “UFO files” collection brings together released PDFs, and the “UFO reports in the UK” page provides another entry point. The Ministry of Defence’s UFO desk closed in 2009, after which files were transferred to The National Archives in batches.",
+   "modality": "reported_fact",
+   "markers": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://discovery.nationalarchives.gov.uk/results/r?_q=UFO",
+     "domain": "discovery.nationalarchives.gov.uk",
+     "label": "The National Archives (UK), Discovery search for “UFO”, https://discovery.nationalarchives.gov.uk/results/r?_q=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.gov.uk/government/collections/ufo-files",
+     "domain": "gov.uk",
+     "label": "Government of the United Kingdom, “UFO files”, https://www.gov.uk/government/collections/ufo-files , accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.gov.uk/government/publications/ufo-reports-in-the-uk",
+     "domain": "gov.uk",
+     "label": "Government of the United Kingdom, “UFO reports in the UK”, https://www.gov.uk/government/publications/ufo-reports-in-the-uk , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "GEIPAN, a unit within the national space agency CNES, publishes current and historical case files rather than only declassified paper. Its public site provides case descriptions and reports, and GEIPAN data is also available through the French open-data platform data.gouv.fr. Cases are anonymised and classified, and the material is mainly in French.",
+   "modality": "statement",
+   "markers": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "refs": [
+    {
+     "marker": 29,
+     "href": "https://cnes.fr/en/projects/geipan",
+     "domain": "cnes.fr",
+     "label": "CNES, “GEIPAN”, https://cnes.fr/en/projects/geipan , accessed December 21, 2026"
+    },
+    {
+     "marker": 30,
+     "href": "https://www.data.gouv.fr/fr/datasets/geipan/",
+     "domain": "data.gouv.fr",
+     "label": "data.gouv.fr, “GEIPAN”, https://www.data.gouv.fr/fr/datasets/geipan/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 31,
+     "href": "https://geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, https://geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 32,
+     "href": "https://www.fab.mil.br/ovni",
+     "domain": "fab.mil.br",
+     "label": "Força Aérea Brasileira, “OVNI”, https://www.fab.mil.br/ovni , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Canada’s Library and Archives Canada maintains an online exhibit, “Canada’s UFOs: The Search for the Unknown”, and a collection search that can be queried for UFO material. The exhibit is a useful curated introduction to Canadian defence records; the search catalogue is where individual files and descriptions are found.",
+   "modality": "reported_fact",
+   "markers": [
+    23,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?q=UFO",
+     "domain": "recherche-collection-search.bac-lac.gc.ca",
+     "label": "Library and Archives Canada, collection search for “UFO”, https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?q=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.naa.gov.au/help-your-research/fact-sheets/ufos",
+     "domain": "naa.gov.au",
+     "label": "National Archives of Australia, “UFOs”, fact sheet, https://www.naa.gov.au/help-your-research/fact-sheets/ufos , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Australia’s National Archives has a dedicated fact sheet on UFOs that explains the relevant Royal Australian Air Force and Department of Air records and how to search them through RecordSearch. New Zealand researchers rely on Archives New Zealand’s Archway catalogue and the National Library’s records search for RNZAF and related material.",
+   "modality": "statement",
+   "markers": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "refs": [
+    {
+     "marker": 25,
+     "href": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx",
+     "domain": "recordsearch.naa.gov.au",
+     "label": "National Archives of Australia, RecordSearch advanced search, https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx , accessed December 21, 2026"
+    },
+    {
+     "marker": 26,
+     "href": "https://archway.archives.govt.nz/",
+     "domain": "archway.archives.govt.nz",
+     "label": "Archives New Zealand, Archway, https://archway.archives.govt.nz/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://natlib.govt.nz/records?text=UFO",
+     "domain": "natlib.govt.nz",
+     "label": "National Library of New Zealand, records search for “UFO”, https://natlib.govt.nz/records?text=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://geipan.cnrs.fr/",
+     "domain": "geipan.cnrs.fr",
+     "label": "GEIPAN, https://geipan.cnrs.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Brazil’s Air Force maintains a public UFO portal, and the Arquivo Nacional holds related official collections. Brazil is one of the more substantial Latin American sources for official UFO material, but access is mainly in Portuguese and the collections are not organised like the US or UK national archives.",
+   "modality": "statement",
+   "markers": [
+    33,
+    34
+   ],
+   "refs": [
+    {
+     "marker": 33,
+     "href": "https://www.gov.br/arquivonacional/pt-br",
+     "domain": "gov.br",
+     "label": "Arquivo Nacional (Brazil), https://www.gov.br/arquivonacional/pt-br , accessed December 21, 2026"
+    },
+    {
+     "marker": 34,
+     "href": "https://www.dgac.gob.cl/sefaa/",
+     "domain": "dgac.gob.cl",
+     "label": "Dirección General de Aeronáutica Civil (Chile), “SEFAA”, https://www.dgac.gob.cl/sefaa/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Chile’s Directorate General of Civil Aviation has published official UFO case material through SEFAA and its predecessor CEFAA. These are official sources, but they differ sharply in scope and searchability: some material is report-level, some is catalogue-level, and there is no shared international index.",
+   "modality": "reported_fact",
+   "markers": [
+    35,
+    36
+   ],
+   "refs": [
+    {
+     "marker": 35,
+     "href": "https://www.dgac.gob.cl/cefaa/",
+     "domain": "dgac.gob.cl",
+     "label": "Dirección General de Aeronáutica Civil (Chile), “CEFAA”, https://www.dgac.gob.cl/cefaa/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 36,
+     "href": "https://www.belspo.be/belspo/home/publ/pub_ostc/SSP/rappSSP_en.stm",
+     "domain": "belspo.be",
+     "label": "Belgian Science Policy Office, “Belgian UFO Study”, https://www.belspo.be/belspo/home/publ/pub_ostc/SSP/rappSSP_en.stm , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Belgium’s 1989–90 UFO wave generated an official BELSPO study, but that is not the same as a comprehensive online archive of every police and military report. Sweden’s Riksarkivet offers a national catalogue search, yet there is no dedicated, globally prominent Swedish UFO portal comparable with GEIPAN.",
+   "modality": "statement",
+   "markers": [
+    37,
+    38
+   ],
+   "refs": [
+    {
+     "marker": 37,
+     "href": "https://sok.riksarkivet.se/?Sokord=UFO",
+     "domain": "sok.riksarkivet.se",
+     "label": "Riksarkivet (Sweden), search for “UFO”, https://sok.riksarkivet.se/?Sokord=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 38,
+     "href": "https://www.theblackvault.com/",
+     "domain": "theblackvault.com",
+     "label": "The Black Vault, https://www.theblackvault.com/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "The Black Vault, the Blue Book Archive and GovernmentAttic host large collections of released or copied documents, but their provenance and completeness vary. 41 They are most useful for locating a document reference that can then be checked against the originating agency or national archive.",
+   "modality": "reported_fact",
+   "markers": [
+    39,
+    40
+   ],
+   "refs": [
+    {
+     "marker": 39,
+     "href": "http://bluebookarchive.org/",
+     "domain": "bluebookarchive.org",
+     "label": "Blue Book Archive, http://bluebookarchive.org/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 40,
+     "href": "https://www.governmentattic.org/",
+     "domain": "governmentattic.org",
+     "label": "GovernmentAttic, https://www.governmentattic.org/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/digitised-official-ufo-archives-around/",
+   "text": "Start with the national archive’s research guide or agency finding aid, not a general web search. Search both historical and current terms: “UFO”, “flying saucer”, “UAP”, “unidentified aerial phenomena” and “unidentified anomalous phenomena”. Check whether a catalogue result has a digitised object attached; a description is not a document. Use the agency, record group or series reference and the date or place of the incident to narrow the search. If a file is closed or redacted, use the relevant freedom-of-information route; the NSA and DoD reading rooms are examples of how to locate released material. Cross-check secondary indexes against the originating archive, and record the file reference rather than relying on a copied PDF alone. 41",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    11,
+    12,
+    18,
+    19,
+    24,
+    25,
+    39
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration (US), “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=UFO",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration (US), Catalogue search for “UFO”, https://catalog.archives.gov/search?q=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “NSA FOIA”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+     "domain": "esd.whs.mil",
+     "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://discovery.nationalarchives.gov.uk/results/r?_q=UFO",
+     "domain": "discovery.nationalarchives.gov.uk",
+     "label": "The National Archives (UK), Discovery search for “UFO”, https://discovery.nationalarchives.gov.uk/results/r?_q=UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.naa.gov.au/help-your-research/fact-sheets/ufos",
+     "domain": "naa.gov.au",
+     "label": "National Archives of Australia, “UFOs”, fact sheet, https://www.naa.gov.au/help-your-research/fact-sheets/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx",
+     "domain": "recordsearch.naa.gov.au",
+     "label": "National Archives of Australia, RecordSearch advanced search, https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/AdvancedSearch.aspx , accessed December 21, 2026"
+    },
+    {
+     "marker": 39,
+     "href": "http://bluebookarchive.org/",
+     "domain": "bluebookarchive.org",
+     "label": "Blue Book Archive, http://bluebookarchive.org/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Freedom of information is a route to existing records, not a disclosure law for the subject.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6,
+    18,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "A request is unnecessary and may be refused as already accessible. Described but not digitised: ask the archive about copying or a research visit before making an FOI request.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    8,
+    12
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.gov.uk/government/collections/ufo-files",
+     "domain": "gov.uk",
+     "label": "Government of the United Kingdom, “UFO files”, https://www.gov.uk/government/collections/ufo-files , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, section 21, https://www.legislation.gov.uk/ukpga/2000/36/section/21 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "FOI does not require an archive to digitise a whole series. Closed or redacted: use the relevant FOI or access law, ask for a review, and be ready to appeal.",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://discovery.nationalarchives.gov.uk/",
+     "domain": "discovery.nationalarchives.gov.uk",
+     "label": "The National Archives (UK), Discovery, https://discovery.nationalarchives.gov.uk/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Exemptions are general, not UFO-specific. Intelligence or defence records: check the agency’s reading room first, then use FOIA or a declassification review.",
+   "modality": "statement",
+   "markers": [
+    11,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/contents",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, https://www.legislation.gov.uk/ukpga/2000/36/contents , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Expect partial release rather than a complete file.",
+   "modality": "statement",
+   "markers": [
+    21,
+    27
+   ],
+   "refs": [
+    {
+     "marker": 21,
+     "href": "https://www.cia.gov/readingroom/",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, FOIA Reading Room, https://www.cia.gov/readingroom/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+     "domain": "esd.whs.mil",
+     "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "In the UK, information reasonably accessible by other means can be withheld under section 21 of the Freedom of Information Act, so asking for a file that is already downloadable is a poor use of the Act. In the US, agencies can similarly point to records already published, while still requiring you to use the FOIA process for records that are not public.",
+   "modality": "reported_fact",
+   "markers": [
+    12,
+    18,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, section 21, https://www.legislation.gov.uk/ukpga/2000/36/section/21 , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "The National Archives and Records Administration (NARA) describes Project Blue Book records in Record Group 341 and points readers to digitised material through its catalogue. But a catalogue result can describe a series, a folder or a microfilm publication rather than a single case file, and a digital object may be attached to the series rather than to the item you first see. In Britain, The National Archives’ UFO guide explains the relevant record series, and Discovery describes what is held, but a catalogue entry does not guarantee a downloadable PDF. The government’s “UFO files” collection does provide released PDFs, yet it is a curated set rather than every record the Ministry of Defence ever held.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    2,
+    6,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog, https://catalog.archives.gov/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://discovery.nationalarchives.gov.uk/",
+     "domain": "discovery.nationalarchives.gov.uk",
+     "label": "The National Archives (UK), Discovery, https://discovery.nationalarchives.gov.uk/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.gov.uk/government/collections/ufo-files",
+     "domain": "gov.uk",
+     "label": "Government of the United Kingdom, “UFO files”, https://www.gov.uk/government/collections/ufo-files , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Check whether the catalogue entry has a digital object, whether it is at series or piece level, and whether the record is marked open or closed. If the file is not online, ask archive staff whether it can be copied or inspected; if it is closed, ask why and whether a review is possible.",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog, https://catalog.archives.gov/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://discovery.nationalarchives.gov.uk/",
+     "domain": "discovery.nationalarchives.gov.uk",
+     "label": "The National Archives (UK), Discovery, https://discovery.nationalarchives.gov.uk/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "The UK’s Ministry of Defence UFO desk closed in 2009, and the released files were transferred to The National Archives in batches; that transfer did not make every page instantly available online.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.gov.uk/government/collections/ufo-files",
+     "domain": "gov.uk",
+     "label": "Government of the United Kingdom, “UFO files”, https://www.gov.uk/government/collections/ufo-files , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "In the UK this is section 40 of the FOI Act; in the US it is generally the privacy exemptions in the FOIA. Defence, security and intelligence: military movements, radar data, sources and intelligence material can fall under national-security or defence exemptions.",
+   "modality": "statement",
+   "markers": [
+    13,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/40",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, section 40, https://www.legislation.gov.uk/ukpga/2000/36/section/40 , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "The UK uses sections 24 and 26; the US uses exemptions for classified and statutorily protected material. Law enforcement and investigations: police reports, witness protection and ongoing inquiries can be withheld under law-enforcement provisions. Deliberative material: internal advice, drafting and policy discussion may be protected in both systems. Already accessible: if the information is already published or reasonably accessible, a request can be refused on that basis.",
+   "modality": "speculation",
+   "markers": [
+    11,
+    12,
+    14,
+    15,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/contents",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, https://www.legislation.gov.uk/ukpga/2000/36/contents , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/21",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, section 21, https://www.legislation.gov.uk/ukpga/2000/36/section/21 , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/26",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, section 26, https://www.legislation.gov.uk/ukpga/2000/36/section/26 , accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.legislation.gov.uk/ukpga/2000/36/section/24",
+     "domain": "legislation.gov.uk",
+     "label": "UK Legislation, Freedom of Information Act 2000, section 24, https://www.legislation.gov.uk/ukpga/2000/36/section/24 , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Agencies are generally expected to release the non-exempt parts of a record, but partial release is normal and can leave the crucial passage blacked out.",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "UK public records are generally transferred to The National Archives after 20 years, but sensitive material can be retained longer and a closure does not automatically end because a request is made. A freedom-of-information request to The National Archives can ask for a review of a closed record, but the exemption test still applies. In the US, classified records can be withheld under the FOIA’s national-security exemption; a Mandatory Declassification Review is a separate route that asks for classification to be reconsidered.",
+   "modality": "statement",
+   "markers": [
+    5,
+    9,
+    10,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.archives.gov/declassification/mdr",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Mandatory Declassification Review”, https://www.archives.gov/declassification/mdr , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.nationalarchives.gov.uk/foi/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “Freedom of Information Act”, https://www.nationalarchives.gov.uk/foi/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.nationalarchives.gov.uk/about/our-role/transparency/20-year-rule/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “The 20-year rule”, https://www.nationalarchives.gov.uk/about/our-role/transparency/20-year-rule/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Before writing, search the relevant reading room and national catalogue, and use the record reference where one exists.",
+   "modality": "statement",
+   "markers": [
+    2,
+    7,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog, https://catalog.archives.gov/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://discovery.nationalarchives.gov.uk/",
+     "domain": "discovery.nationalarchives.gov.uk",
+     "label": "The National Archives (UK), Discovery, https://discovery.nationalarchives.gov.uk/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.cia.gov/readingroom/",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, FOIA Reading Room, https://www.cia.gov/readingroom/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Blue Book material sits with NARA; intelligence material sits with the agency that created it. Use the record reference.",
+   "modality": "statement",
+   "markers": [
+    1,
+    21,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.cia.gov/readingroom/",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, FOIA Reading Room, https://www.cia.gov/readingroom/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.fbi.gov/services/records-management/foia",
+     "domain": "fbi.gov",
+     "label": "Federal Bureau of Investigation, “Freedom of Information Act”, https://www.fbi.gov/services/records-management/foia , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Record group, series, microfilm publication, date and place are more useful than a subject keyword alone. Ask for records, not answers. “All records concerning the reported sighting at X on Y” is a records request; “What was the UFO?” is not. Use the correct portal.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    6,
+    18,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "In the US, FOIA.gov and agency FOIA pages; in the UK, the relevant public authority and The National Archives for closed records it holds. Ask for an electronic copy and a fee estimate.",
+   "modality": "statement",
+   "markers": [
+    9,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.nationalarchives.gov.uk/foi/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “Freedom of Information Act”, https://www.nationalarchives.gov.uk/foi/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "If a fee waiver is available, explain why disclosure is in the public interest; it is not automatic. Diary the deadline and appeal.",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "Appeals go to the Information Commissioner in the UK and through the agency and the Department of Justice process in the US.",
+   "modality": "statement",
+   "markers": [
+    16,
+    18,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/",
+     "domain": "ico.org.uk",
+     "label": "Information Commissioner’s Office, “Freedom of Information Act guidance”, https://ico.org.uk/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "A short list of dated incidents, offices or file references will usually produce a better response than a single sweeping demand.",
+   "modality": "statement",
+   "markers": [
+    18,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "The CIA’s reading room hosts a curated UFO collection; the FBI’s Vault has a UFO page; the NSA has a small historical UFO release; and the Department of Defense maintains its own reading room. Searching those collections first can save a request, but a negative search does not prove that no record exists.",
+   "modality": "statement",
+   "markers": [
+    21,
+    22,
+    23,
+    25,
+    27
+   ],
+   "refs": [
+    {
+     "marker": 21,
+     "href": "https://www.cia.gov/readingroom/",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, FOIA Reading Room, https://www.cia.gov/readingroom/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+     "domain": "esd.whs.mil",
+     "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "They cannot declassify material or override an exemption. For classified US records, a Mandatory Declassification Review can be used alongside or instead of FOIA; for current UAP material, the All-domain Anomaly Resolution Office and the Department of Defense are the relevant starting points.",
+   "modality": "statement",
+   "markers": [
+    5,
+    6,
+    9,
+    27,
+    28
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.archives.gov/declassification/mdr",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Mandatory Declassification Review”, https://www.archives.gov/declassification/mdr , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.nationalarchives.gov.uk/foi/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “Freedom of Information Act”, https://www.nationalarchives.gov.uk/foi/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+     "domain": "esd.whs.mil",
+     "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "All-domain Anomaly Resolution Office, https://www.aaro.mil/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "The statutory labels differ, but the practical rule is the same: identify the agency, describe the record, and appeal a refusal.",
+   "modality": "statement",
+   "markers": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "refs": [
+    {
+     "marker": 29,
+     "href": "https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy.html",
+     "domain": "canada.ca",
+     "label": "Government of Canada, “Access to Information and Privacy”, https://www.canada.ca/en/treasury-board-secretariat/services/access-information-privacy.html , accessed December 21, 2026"
+    },
+    {
+     "marker": 30,
+     "href": "https://www.oaic.gov.au/freedom-of-information",
+     "domain": "oaic.gov.au",
+     "label": "Office of the Australian Information Commissioner, “Freedom of information”, https://www.oaic.gov.au/freedom-of-information , accessed December 21, 2026"
+    },
+    {
+     "marker": 31,
+     "href": "https://www.ombudsman.parliament.nz/resources/guide-official-information-act",
+     "domain": "ombudsman.parliament.nz",
+     "label": "Office of the Ombudsman (New Zealand), “Guide to the Official Information Act”, https://www.ombudsman.parliament.nz/resources/guide-official-information-act , accessed December 21, 2026"
+    },
+    {
+     "marker": 32,
+     "href": "https://www.cada.fr/",
+     "domain": "cada.fr",
+     "label": "Commission d’accès aux documents administratifs (France), https://www.cada.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "A successful request can produce a copy of an existing record, often with redactions; it can confirm that a record exists, unless an agency lawfully refuses to confirm or deny; and it can supply metadata such as dates, file titles and reference numbers. It cannot require an agency to create a new record, answer a question, reopen an old investigation, or override a valid classification. Nor does it guarantee the whole file: partial release and missing annexes are common.",
+   "modality": "statement",
+   "markers": [
+    18,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.foia.gov/how-to.html",
+     "domain": "foia.gov",
+     "label": "FOIA.gov, “How to Make a FOIA Request”, https://www.foia.gov/how-to.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/why-the-ufo-file-you-want-is-still/",
+   "text": "The request is a way into the record, not a substitute for reading it.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book/UFO Records”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), “UFOs”, research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+     "domain": "justice.gov",
+     "label": "US Department of Justice, “Freedom of Information Act, 5 U.S.C. § 552”, https://www.justice.gov/oip/freedom-information-act-5-usc-552 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "GEIPAN — the Groupe d'études et d'information sur les phénomènes aérospatiaux non identifiés — is the French state's working case file on unidentified aerospace phenomena, run from inside the national space agency CNES. Its public database is free, searchable and unusually open: anonymised reports, investigation notes and classifications are published online, and files are added and revised as new reports arrive rather than released once and left frozen. That makes it the nearest thing any government runs to a live UFO database, and the natural test case for what open official recordkeeping can and cannot settle.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.cnes.fr/en/projects/geipan",
+     "domain": "cnes.fr",
+     "label": "CNES, GEIPAN project page, https://www.cnes.fr/en/projects/geipan , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "The interface and the documents are in French, and the database is a case-management record rather than the whole of France's defence paperwork.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "GEIPAN began as GEPAN in 1977, created within CNES under Claude Poher, and it was the first government body anywhere to be given a standing mandate to investigate reports rather than to dismiss or refer them. It was renamed SEPRA in 1988, when the unit also took on the tracking of space-debris re-entries, and it was reorganised under its present name in 2005. That lineage explains the shape of the collection: it is not a declassified trove like the US Air Force's Project Blue Book, whose records stop in 1969, but the ongoing product of a small office that still takes in testimony.",
+   "modality": "statement",
+   "markers": [
+    5,
+    14,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, \"Project Blue Book/UFO Records\", https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://fr.wikipedia.org/wiki/Claude_Poher",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"Claude Poher\", https://fr.wikipedia.org/wiki/Claude_Poher , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "Much French testimony reaches GEIPAN through the gendarmerie, which has long taken written statements from members of the public and forwarded the UFO-related ones to CNES; witnesses can also report directly through GEIPAN's own site. When a case needs corroboration, the file can draw on other arms of the state — civil aviation for air traffic, the national meteorological service for weather at the time of the sighting. The Ministry of the Armed Forces is a separate institution whose own paperwork is held elsewhere, which is why GEIPAN does not contain military radar data or anything still classified.",
+   "modality": "statement",
+   "markers": [
+    1,
+    9,
+    10,
+    11,
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.gendarmerie.interieur.gouv.fr/",
+     "domain": "gendarmerie.interieur.gouv.fr",
+     "label": "Gendarmerie nationale, https://www.gendarmerie.interieur.gouv.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.defense.gouv.fr/",
+     "domain": "defense.gouv.fr",
+     "label": "Ministère des Armées, https://www.defense.gouv.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://meteofrance.com/",
+     "domain": "meteofrance.com",
+     "label": "Météo-France, https://meteofrance.com/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.ecologie.gouv.fr/",
+     "domain": "ecologie.gouv.fr",
+     "label": "Ministère de la Transition écologique, Direction générale de l'aviation civile, https://www.ecologie.gouv.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://fr.wikipedia.org/wiki/Gendarmerie_nationale_(France)",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"Gendarmerie nationale (France)\", https://fr.wikipedia.org/wiki/Gendarmerie_nationale_(France) , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "So the correct way to describe GEIPAN is as a service with a database attached, not a national archive. It holds its own case files from 1977 onwards, publishes a public-facing version of them, and keeps its working papers.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.cnes.fr/",
+     "domain": "cnes.fr",
+     "label": "CNES, Centre national d'études spatiales, https://www.cnes.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "Every public file carries one of four letters, and this code is the first thing to read. The categories describe how much is known, not how strange the report is:",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "A C case tells you nothing except that the observation was vague; a D case is the small residue that survived investigation. GEIPAN's own figures suggest that D cases are only a small minority of the total, while A and B files dominate — a reminder that official interest in UFOs is mostly an exercise in identifying things.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "First, the letters can change: a B case can be upgraded or downgraded if a witness supplies a date, a photograph or a fuller description, and a C case can become a D only if enough new material arrives. Second, \"D\" is a statement about the evidence, not about the object.",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "It records that a qualified group could not explain its file, not that a craft, a visitor or any extraordinary claim has been established.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "Names of witnesses are removed, and the public versions are stripped of identifying details before release. France has a strict data-protection regime enforced by the CNIL, the national data-protection authority, and personal testimony — much of it given by people describing something odd near their home or workplace — is exactly the kind of material that cannot simply be released with identities attached.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    4,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.cnil.fr/",
+     "domain": "cnil.fr",
+     "label": "Commission nationale de l'informatique et des libertés, CNIL, https://www.cnil.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "You may also find that a case exists in the catalogue but has little or no attached documentation, because the report came in with almost nothing to check. And you should not expect every submission to appear at all: ongoing investigations and incomplete records naturally come later or not at all.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "The public site is monolingual, and the vocabulary is the main obstacle for non-French readers. A few terms unlock most files.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "French officialdom says PAN (phénomène aérospatial non identifié) rather than UFO, so the useful search term is not always the English one. A dossier is the case file; a synthèse is the published summary; a procès-verbal or PV is the formal statement taken from a witness, usually by the gendarmerie; and a cas D is a confirmed unresolved case.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    5,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.gendarmerie.interieur.gouv.fr/",
+     "domain": "gendarmerie.interieur.gouv.fr",
+     "label": "Gendarmerie nationale, https://www.gendarmerie.interieur.gouv.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "A good demonstration is the celebrated Trans-en-Provence case of 8 January 1981, in which a farmer reported a low pass above his property and GEPAN followed up with soil and vegetation sampling. The file shows what the database does at its best: a named date, an on-site examination, a written record and a classification — and, decades on, still a case that has not been resolved.",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Trans-en-Provence UFO case\", https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "It also shows the limits, because the physical analysis was contested and the record remains a documentary one.",
+   "modality": "disputed",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Trans-en-Provence UFO case\", https://en.wikipedia.org/wiki/Trans-en-Provence_UFO_case , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "GEIPAN's case list lengthens each year, classifications get revisited, and modern reports increasingly involve ordinary hardware — satellites in train, drones, paper lanterns — that was never part of the 1970s vocabulary. Anyone comparing France with another country is therefore comparing a moving picture with a photograph.",
+   "modality": "inference",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "In parallel, the terminology of the field has shifted towards UAP, or unidentified anomalous phenomena, in the United States and in international bodies, and GEIPAN's French-language \"PAN\" should be treated as the same broad subject in older clothing.",
+   "modality": "statement",
+   "markers": [
+    19,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"Unidentified flying object\", https://en.wikipedia.org/wiki/Unidentified_flying_object , accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://science.nasa.gov/uap/",
+     "domain": "science.nasa.gov",
+     "label": "NASA, \"UAP Independent Study\", https://science.nasa.gov/uap/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "Set GEIPAN beside the US Project Blue Book files at the National Archives, or the UK Ministry of Defence files at Kew, and the difference is stark. Both of those collections are closed historical series: the paperwork was created, retired and released decades later, so a reader sees only the finished reasoning of a disbanded body.",
+   "modality": "reported_fact",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, \"Project Blue Book/UFO Records\", https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), \"UFOs\" research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "GEIPAN's database is updated, searchable and linked to a reporting route, so you can watch an official process in progress — a report arrives, a statement is taken, a case is filed as C, and later perhaps a photograph moves it to B.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "If you want to reuse the material, GEIPAN's data has also been published through the French state open-data platform data.gouv.fr, alongside datasets from CNES, which is a further route to the same records than the website itself.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.data.gouv.fr/fr/search/?q=geipan",
+     "domain": "data.gouv.fr",
+     "label": "data.gouv.fr, Search for GEIPAN datasets, https://www.data.gouv.fr/fr/search/?q=geipan , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.data.gouv.fr/fr/organizations/cnes/",
+     "domain": "data.gouv.fr",
+     "label": "data.gouv.fr, CNES organisation page, https://www.data.gouv.fr/fr/organizations/cnes/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "A live database is not settled by design, so a citation to a GEIPAN classification should always carry the date you checked it, in the same way you would date any other online record.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.geipan.fr/",
+     "domain": "geipan.fr",
+     "label": "GEIPAN, GEIPAN official website, https://www.geipan.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "It does not hold military radar tracks, intelligence material or defence correspondence; those sit with other French state bodies, and historical defence records can be pursued through the Service historique de la Défense. The wider French archival system, including the Archives nationales, describes public records generically rather than cataloguing UFO files as a special collection, so a reader has to search by office and series reference rather than by subject.",
+   "modality": "statement",
+   "markers": [
+    10,
+    16,
+    22
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://www.defense.gouv.fr/",
+     "domain": "defense.gouv.fr",
+     "label": "Ministère des Armées, https://www.defense.gouv.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://www.servicehistorique.sga.defense.gouv.fr/",
+     "domain": "servicehistorique.sga.defense.gouv.fr",
+     "label": "Service historique de la Défense, https://www.servicehistorique.sga.defense.gouv.fr/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.archives-nationales.culture.gouv.fr/",
+     "domain": "archives-nationales.culture.gouv.fr",
+     "label": "Archives nationales (France), https://www.archives-nationales.culture.gouv.fr/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/inside-geipan-frances-official-case/",
+   "text": "It is an agency service with a public-information mission, its staff are enough to investigate only a portion of submissions, and off-the-shelf French writing on the subject is often shaped by the so-called COMETA report of 1999, an independent group's work that was widely read but never an official agency publication. The safest way to use the database is therefore narrow and repetitive: check the classification, read the underlying summary, note the date, and compare with the corresponding file in another country's system where one exists. GEIPAN is an unusually accessible official source, and that is its value — not its ability to tell anyone what one of its unexplained cases actually was.",
+   "modality": "inference",
+   "markers": [
+    4,
+    5,
+    13,
+    14,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/GEIPAN",
+     "domain": "en.wikipedia.org",
+     "label": "Wikipedia, \"GEIPAN\", https://en.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://fr.wikipedia.org/wiki/GEIPAN",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"GEIPAN\", https://fr.wikipedia.org/wiki/GEIPAN , accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://fr.wikipedia.org/wiki/Rapport_COMETA",
+     "domain": "fr.wikipedia.org",
+     "label": "Wikipédia, \"Rapport COMETA\", https://fr.wikipedia.org/wiki/Rapport_COMETA , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, \"Project Blue Book/UFO Records\", https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/",
+     "domain": "nationalarchives.gov.uk",
+     "label": "The National Archives (UK), \"UFOs\" research guide, https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "NARA holds the US Air Force’s Blue Book records in Record Group 341 and identifies microfilm publication T1206 as the core copy, with the National Archives Catalog providing digitised records and descriptions. The decisive comparison is straightforward: NARA is free and authoritative but its hierarchy can be awkward to navigate; Fold3 and Ancestry are easier to browse but paywalled and reproduce the same microfilm rather than adding a separate official archive. Blue Book is also not the whole American record: CIA, FBI and NSA releases sit in separate systems and need separate checks.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Record Group 341, Records of Headquarters U.S. Air Force (Air Staff)”, https://www.archives.gov/research/guide-fed-records/groups/341.html , accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.fold3.com/publication/19/project-blue-book",
+     "domain": "fold3.com",
+     "label": "Fold3, “Project Blue Book”, https://www.fold3.com/publication/19/project-blue-book , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.ancestry.com/search/collections/1355/",
+     "domain": "ancestry.com",
+     "label": "Ancestry, “Project Blue Book”, https://www.ancestry.com/search/collections/1355/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.archives.gov/research/microfilm",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Microfilm Publications”, https://www.archives.gov/research/microfilm , accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Search the catalog for “Project Blue Book” and for Record Group 341, then open the series hierarchy and check for attached digital objects. This is the best route for a citable, verifiable file reference.",
+   "modality": "statement",
+   "markers": [
+    2,
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for Record Group 341, https://catalog.archives.gov/search?q=Record%20Group%20341 , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.archives.gov/research/catalog/help/search-tips",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Both present Project Blue Book material through subscription viewers. They can be quicker for bulk browsing, but they are presentations of the same official microfilm, not independent government archives.",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.fold3.com/publication/19/project-blue-book",
+     "domain": "fold3.com",
+     "label": "Fold3, “Project Blue Book”, https://www.fold3.com/publication/19/project-blue-book , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.ancestry.com/search/collections/1355/",
+     "domain": "ancestry.com",
+     "label": "Ancestry, “Project Blue Book”, https://www.ancestry.com/search/collections/1355/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Use Blue Book for Air Force casework, then check CIA, FBI, NSA and later UAP releases for related material.",
+   "modality": "statement",
+   "markers": [
+    10,
+    12,
+    14,
+    17
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "All-domain Anomaly Resolution Office, https://www.aaro.mil/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "NARA’s Project Blue Book page gives the basic figures: the Air Force recorded 12,618 sightings between 1947 and 1969, of which 701 remained unidentified. It also places the records in Record Group 341, Records of Headquarters US Air Force (Air Staff), and identifies microfilm publication T1206. Those details matter because a Blue Book citation is only useful if it includes the record group, series or microfilm reference, and enough date or place information to find the case again.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Record Group 341, Records of Headquarters U.S. Air Force (Air Staff)”, https://www.archives.gov/research/guide-fed-records/groups/341.html , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Record Group 341 is not a single UFO file; it is the wider Air Force staff records group within which the Blue Book material sits. NARA’s catalogue is the finding aid for the series and digital objects, and its Project Blue Book search results can lead to series-level descriptions as well as individual digitised items. The practical consequence is that a catalogue hit is not always a single case file.",
+   "modality": "statement",
+   "markers": [
+    2,
+    4,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.archives.gov/research/guide-fed-records/groups/341.html",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Record Group 341, Records of Headquarters U.S. Air Force (Air Staff)”, https://www.archives.gov/research/guide-fed-records/groups/341.html , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.archives.gov/research/catalog/help/search-tips",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "You may be looking at a series description, a folder description or a digitised microfilm item, and you need to open the hierarchy to see what is actually attached.",
+   "modality": "speculation",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.archives.gov/research/catalog/help/search-tips",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "NARA’s own Project Blue Book page is the best starting point because it ties the record group, the microfilm publication and the online catalogue together. The National Archives Catalog search for “Project Blue Book” is the free entry point for digitised material. A search for T1206 is useful when you want to locate the microfilm publication itself rather than a case keyword. NARA also maintains a broader UAP records page, which is useful for later official material but should not be confused with the historical Blue Book series.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.archives.gov/research/topics/uaps",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Unidentified Anomalous Phenomena (UAP) Records”, https://www.archives.gov/research/topics/uaps , accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://catalog.archives.gov/search?q=T1206",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “T1206”, https://catalog.archives.gov/search?q=T1206 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "NARA’s catalogue can show both, and the catalogue search tips explain how to work with the hierarchy rather than relying on a single keyword result. For Blue Book, the digitised microfilm is the main free online route, while the catalogue supplies the surrounding description and reference data.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    6,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.archives.gov/research/catalog/help/search-tips",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.archives.gov/research/microfilm",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Microfilm Publications”, https://www.archives.gov/research/microfilm , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Fold3’s Project Blue Book collection and Ancestry’s Project Blue Book collection offer their own browsing interfaces, but they do not replace the official record group or the NARA reference. If you only need to read a case, NARA should be tried first; if you need to browse a long microfilm sequence quickly, a subscription may save time, provided you record the NARA reference as well.",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.fold3.com/publication/19/project-blue-book",
+     "domain": "fold3.com",
+     "label": "Fold3, “Project Blue Book”, https://www.fold3.com/publication/19/project-blue-book , accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.ancestry.com/search/collections/1355/",
+     "domain": "ancestry.com",
+     "label": "Ancestry, “Project Blue Book”, https://www.ancestry.com/search/collections/1355/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Search the NARA Catalog for the exact phrase “Project Blue Book”, then narrow by Record Group 341 if the results are too broad. Open the series description and look for an attached digital object or a link to digitised microfilm; do not assume a catalogue entry is a download. Search by date and place as well as the case name.",
+   "modality": "statement",
+   "markers": [
+    2,
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for Record Group 341, https://catalog.archives.gov/search?q=Record%20Group%20341 , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.archives.gov/research/catalog/help/search-tips",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Blue Book files are often described by incident date, location or project terminology rather than by a modern UFO keyword. Note the record group, series title, microfilm publication and any folder or item reference; that combination is what makes the citation reproducible. If the catalogue points to T1206, use the microfilm search route to locate the publication and then return to the series hierarchy. Cross-check any secondary index against NARA rather than treating a copied PDF as the official record.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    9,
+    22,
+    24,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.archives.gov/research/microfilm",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Microfilm Publications”, https://www.archives.gov/research/microfilm , accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.theblackvault.com/",
+     "domain": "theblackvault.com",
+     "label": "The Black Vault, https://www.theblackvault.com/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.governmentattic.org/",
+     "domain": "governmentattic.org",
+     "label": "GovernmentAttic, https://www.governmentattic.org/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://catalog.archives.gov/search?q=T1206",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “T1206”, https://catalog.archives.gov/search?q=T1206 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Searching both the project name and the record group is more reliable than a single broad keyword.",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://catalog.archives.gov/search?q=Record%20Group%20341",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for Record Group 341, https://catalog.archives.gov/search?q=Record%20Group%20341 , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "The CIA’s FOIA reading room hosts a curated collection called “UFOs: Fact or Fiction?” and a searchable release database. The FBI’s Vault has a UFO page, and it includes the 1950 Guy Hottel memorandum, which records a second-hand report rather than a Blue Book case file or direct physical evidence. The NSA has a small historical UFO document release and a general FOIA page.",
+   "modality": "statement",
+   "markers": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.cia.gov/readingroom/search/site/ufo",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, FOIA reading room search for “UFO”, https://www.cia.gov/readingroom/search/site/ufo , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “Guy Hottel”, FBI Vault, https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%201%20of%201/view , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “NSA FOIA”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "The correct method is to treat each agency’s release as a separate official source and compare the dates, names and claims rather than assuming a single integrated file exists.",
+   "modality": "statement",
+   "markers": [
+    10,
+    12,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+     "domain": "cia.gov",
+     "label": "Central Intelligence Agency, “UFOs: Fact or Fiction?”, https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction , accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO”, FBI Vault, https://vault.fbi.gov/UFO , accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO Documents”, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO-Documents/ , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "The Department of Defense maintains a FOIA reading room, the All-domain Anomaly Resolution Office is the current UAP office, and the Office of the Director of National Intelligence and NASA have published assessments and studies. These are relevant to the wider UAP record but should not be read back into Project Blue Book as if they were part of the 1947–1969 case series.",
+   "modality": "reported_fact",
+   "markers": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://www.esd.whs.mil/FOID/Reading-Room/",
+     "domain": "esd.whs.mil",
+     "label": "Department of Defense, “FOIA Reading Room”, https://www.esd.whs.mil/FOID/Reading-Room/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "All-domain Anomaly Resolution Office, https://www.aaro.mil/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "Office of the Director of National Intelligence, “Preliminary Assessment: Unidentified Aerial Phenomena”, https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf , accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf",
+     "domain": "dni.gov",
+     "label": "Office of the Director of National Intelligence, “2022 Annual Report on Unidentified Aerial Phenomena”, https://www.dni.gov/files/ODNI/documents/assessments/2022-Annual-Report-UAP-20230112.pdf , accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://science.nasa.gov/uap/",
+     "domain": "science.nasa.gov",
+     "label": "National Aeronautics and Space Administration, “UAP Independent Study”, https://science.nasa.gov/uap/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+     "domain": "nasa.gov",
+     "label": "National Aeronautics and Space Administration, “UAP Independent Study Team Final Report”, https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "NARA’s figure of 701 unidentified cases records an investigative outcome, not a finding of extraterrestrial origin. A case marked unidentified may reflect missing data, ambiguous witness testimony or an investigation that stopped; the label itself does not resolve the event.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.archives.gov/research/military/air-force/ufos",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “Project Blue Book”, https://www.archives.gov/research/military/air-force/ufos , accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/blue-book-files/",
+   "text": "Catalogue descriptions can be coarse, scanned microfilm can be hard to read, and a search result may sit at series level rather than case level. Non-official indexes such as The Black Vault, the Blue Book Archive and GovernmentAttic can help locate documents, but they should be used as finding aids and checked against NARA or the originating agency. The safest research sequence is therefore NARA first, agency release second, secondary index last.",
+   "modality": "inference",
+   "markers": [
+    2,
+    6,
+    22,
+    23,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives and Records Administration, National Archives Catalog search for “Project Blue Book”, https://catalog.archives.gov/search?q=%22Project%20Blue%20Book%22 , accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.archives.gov/research/catalog/help/search-tips",
+     "domain": "archives.gov",
+     "label": "National Archives and Records Administration, “How to Search the National Archives Catalog”, https://www.archives.gov/research/catalog/help/search-tips , accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.theblackvault.com/",
+     "domain": "theblackvault.com",
+     "label": "The Black Vault, https://www.theblackvault.com/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://bluebookarchive.org/",
+     "domain": "bluebookarchive.org",
+     "label": "Blue Book Archive, https://bluebookarchive.org/ , accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.governmentattic.org/",
+     "domain": "governmentattic.org",
+     "label": "GovernmentAttic, https://www.governmentattic.org/ , accessed December 21, 2026"
+    }
+   ]
+  }
+ ]
+}

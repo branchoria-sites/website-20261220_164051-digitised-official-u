@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-21T00:43:51",
+  "passed": true,
+  "baseline": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Digitised_official_UFO_archives_ar_e23dd7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Digitised_official_UFO_archives_ar_e23dd7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_access_limits_and_foia_d9735c": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_geipan_case_database_d17627": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Digitised_official_UFO_archives_ar_e23dd7_project_blue_book_records_ad1d41": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 5,
+  "regressions": []
+}
