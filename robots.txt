@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261220_164051-digitised-official-u/sitemap.xml
+Sitemap: http://ufo-archive-files.branchoria.com/sitemap.xml
